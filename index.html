@@ -1,0 +1,2022 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zainab Sansa | Content Marketing Strategist &amp; Brand Storyteller</title>
+
+  <!-- Editorial Typography: Playfair Display (Serif) + Plus Jakarta Sans (Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Self-Contained Responsive CSS (Works 100% in every browser, locally & on Vercel) -->
+  <style>
+    :root {
+      --blush: #F7DED7;
+      --blush-deep: #EED0C8;
+      --offwhite: #FFFDFC;
+      --border-blush: #EBC4C5;
+      --burgundy: #58092B;
+      --dusty-rose: #B16D80;
+      --dusty-rose-dark: #9A586B;
+      --shadow-editorial: 0 10px 30px -12px rgba(88, 9, 43, 0.08);
+      --shadow-editorial-hover: 0 18px 40px -14px rgba(88, 9, 43, 0.14);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--blush);
+      color: var(--burgundy);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body::selection {
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+    }
+
+    /* Subtle editorial paper grain overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.025;
+      background-image: radial-gradient(#58092B 0.75px, transparent 0.75px);
+      background-size: 18px 18px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 64rem;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 1.25rem;
+      padding-right: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+      }
+    }
+
+    /* Top Reading Progress Bar */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      z-index: 60;
+      pointer-events: none;
+    }
+    .progress-fill {
+      height: 100%;
+      background-color: var(--dusty-rose);
+      width: 0%;
+      transition: width 0.1s ease-out;
+    }
+
+    /* Header & Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(247, 222, 215, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-blush);
+      transition: box-shadow 0.3s ease;
+    }
+    .site-header.scrolled {
+      box-shadow: 0 4px 20px rgba(88, 9, 43, 0.06);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+    .brand-logo {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+      color: var(--burgundy);
+      transition: color 0.2s ease;
+    }
+    .brand-logo:hover {
+      color: var(--dusty-rose);
+    }
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 2rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: rgba(88, 9, 43, 0.85);
+    }
+    .desktop-nav a:hover {
+      color: var(--dusty-rose);
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+    .linkedin-pill {
+      display: none;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 1rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border: 1px solid var(--border-blush);
+      background-color: var(--offwhite);
+      color: var(--burgundy);
+      transition: all 0.25s ease;
+    }
+    .linkedin-pill:hover {
+      border-color: var(--dusty-rose);
+      transform: translateY(-2px);
+    }
+    .mobile-menu-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.5rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border-blush);
+      background-color: var(--offwhite);
+      color: var(--burgundy);
+    }
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border-blush);
+      background-color: rgba(255, 253, 252, 0.97);
+      padding: 1rem 1.25rem;
+    }
+    .mobile-drawer.open {
+      display: block;
+    }
+    .mobile-drawer a {
+      display: block;
+      padding: 0.65rem 0.85rem;
+      border-radius: 0.75rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+    .mobile-drawer a:hover {
+      background-color: rgba(247, 222, 215, 0.6);
+    }
+
+    @media (min-width: 640px) {
+      .linkedin-pill {
+        display: inline-flex;
+      }
+    }
+    @media (min-width: 768px) {
+      .desktop-nav {
+        display: flex;
+      }
+      .mobile-menu-btn {
+        display: none;
+      }
+    }
+
+    /* Hero Section */
+    .hero-section {
+      border-bottom: 1px solid var(--border-blush);
+    }
+    .hero-banner {
+      background-color: rgba(238, 208, 200, 0.55);
+      border-bottom: 1px solid rgba(235, 196, 197, 0.85);
+      padding-top: 2.75rem;
+      padding-bottom: 2.75rem;
+    }
+    @media (min-width: 640px) {
+      .hero-banner {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+      }
+    }
+    .eyebrow {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-weight: 700;
+      color: var(--dusty-rose);
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+    .hero-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      max-width: 54rem;
+    }
+    @media (min-width: 640px) {
+      .hero-title {
+        font-size: 3rem;
+      }
+    }
+
+    .hero-body {
+      padding-top: 3rem;
+      padding-bottom: 3.5rem;
+    }
+    @media (min-width: 640px) {
+      .hero-body {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+      }
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+    @media (min-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 7fr 5fr;
+        gap: 2.5rem;
+      }
+    }
+    .hero-lead {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--burgundy);
+      line-height: 1.5;
+      margin-bottom: 1.05rem;
+    }
+    @media (min-width: 640px) {
+      .hero-lead {
+        font-size: 1.4rem;
+      }
+    }
+    .hero-sub {
+      font-size: 0.95rem;
+      color: rgba(88, 9, 43, 0.86);
+      line-height: 1.72;
+      margin-bottom: 1.55rem;
+    }
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.45rem;
+      border-radius: 9999px;
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.84rem;
+      box-shadow: var(--shadow-editorial);
+      transition: all 0.25s ease;
+    }
+    .btn-primary:hover {
+      background-color: var(--dusty-rose-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-editorial-hover);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.3rem;
+      border-radius: 9999px;
+      background-color: var(--offwhite);
+      color: var(--burgundy);
+      border: 1px solid var(--border-blush);
+      font-weight: 600;
+      font-size: 0.84rem;
+      transition: all 0.25s ease;
+    }
+    .btn-secondary:hover {
+      border-color: var(--dusty-rose);
+      transform: translateY(-2px);
+    }
+
+    /* Profile & Dossier Card */
+    .dossier-card {
+      border-radius: 1rem;
+      background-color: var(--offwhite);
+      border: 1px solid var(--border-blush);
+      padding: 1.65rem;
+      box-shadow: var(--shadow-editorial);
+    }
+    .portrait-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border-blush);
+    }
+    .portrait-ring {
+      position: relative;
+      width: 7.5rem;
+      height: 7.5rem;
+      border-radius: 9999px;
+      padding: 4px;
+      background: linear-gradient(135deg, var(--burgundy), var(--dusty-rose), var(--border-blush));
+      box-shadow: 0 8px 20px rgba(88, 9, 43, 0.14);
+      margin-bottom: 0.85rem;
+    }
+    .portrait-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 9999px;
+      background-color: var(--blush);
+    }
+    .portrait-fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      border-radius: 9999px;
+      background-color: var(--burgundy);
+      color: var(--offwhite);
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
+      font-size: 1.65rem;
+      align-items: center;
+      justify-content: center;
+    }
+    .portrait-fallback.show {
+      display: flex;
+    }
+    .status-dot {
+      position: absolute;
+      bottom: 4px;
+      right: 4px;
+      width: 15px;
+      height: 15px;
+      border-radius: 9999px;
+      background-color: #059669;
+      border: 2px solid var(--offwhite);
+    }
+    .dossier-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--burgundy);
+    }
+    .dossier-role {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--dusty-rose);
+      margin-top: 0.15rem;
+    }
+    .status-badge {
+      margin-top: 0.65rem;
+      display: inline-block;
+      padding: 0.2rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background-color: var(--blush);
+      color: var(--burgundy);
+      border: 1px solid var(--border-blush);
+    }
+    .dossier-list {
+      margin-top: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      font-size: 0.82rem;
+    }
+    .dossier-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .dossier-label {
+      color: rgba(88, 9, 43, 0.7);
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+    .dossier-value {
+      color: var(--burgundy);
+      font-weight: 600;
+      text-align: right;
+    }
+
+    /* Section Styling */
+    .section-pillars {
+      padding-top: 3.75rem;
+      padding-bottom: 4.25rem;
+      border-bottom: 1px solid var(--border-blush);
+      background-color: rgba(255, 253, 252, 0.5);
+    }
+    .section-header-center {
+      text-align: center;
+      max-width: 42rem;
+      margin: 0 auto 2.5rem auto;
+    }
+    .section-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      line-height: 1.2;
+    }
+    @media (min-width: 640px) {
+      .section-title {
+        font-size: 2.25rem;
+      }
+    }
+    .section-desc {
+      font-size: 0.9rem;
+      color: rgba(88, 9, 43, 0.8);
+      margin-top: 0.6rem;
+      line-height: 1.65;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    @media (min-width: 768px) {
+      .pillars-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .pillar-card {
+      border-radius: 1rem;
+      background-color: var(--offwhite);
+      border: 1px solid var(--border-blush);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-editorial);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-editorial-hover);
+    }
+    .pillar-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+    .pillar-num {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--dusty-rose);
+    }
+    .pillar-icon {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 0.5rem;
+      background-color: var(--blush);
+      border: 1px solid var(--border-blush);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
+      font-size: 0.8rem;
+      color: var(--burgundy);
+    }
+    .pillar-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      margin-bottom: 0.6rem;
+    }
+    .pillar-text {
+      font-size: 0.875rem;
+      color: rgba(88, 9, 43, 0.82);
+      line-height: 1.65;
+    }
+
+    /* How I Measure Impact Strip */
+    .impact-strip {
+      margin-top: 2.5rem;
+      border-radius: 1rem;
+      background-color: var(--offwhite);
+      border: 1px solid var(--border-blush);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-editorial);
+    }
+    .impact-header {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border-blush);
+      margin-bottom: 1.35rem;
+    }
+    @media (min-width: 768px) {
+      .impact-header {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+    .impact-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--burgundy);
+    }
+    .impact-caption {
+      font-size: 0.82rem;
+      color: rgba(88, 9, 43, 0.78);
+      max-width: 30rem;
+    }
+    .impact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+    @media (min-width: 768px) {
+      .impact-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .impact-stage {
+      padding: 1rem 1.1rem;
+      border-radius: 0.75rem;
+      background-color: rgba(247, 222, 215, 0.38);
+      border: 1px solid rgba(235, 196, 197, 0.85);
+    }
+    .impact-stage-kicker {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--dusty-rose);
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+    .impact-stage-question {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      margin-bottom: 0.45rem;
+    }
+    .impact-stage-metrics {
+      font-size: 0.82rem;
+      color: rgba(88, 9, 43, 0.85);
+      line-height: 1.6;
+    }
+
+    /* Featured Work & Filter Tabs */
+    .section-work {
+      padding-top: 4rem;
+      padding-bottom: 5rem;
+    }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .filter-tab {
+      padding: 0.55rem 1.05rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background-color: var(--offwhite);
+      color: var(--burgundy);
+      border: 1px solid var(--border-blush);
+      transition: all 0.2s ease;
+    }
+    .filter-tab:hover {
+      border-color: var(--dusty-rose);
+    }
+    .filter-tab.active {
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+      border-color: var(--dusty-rose);
+      box-shadow: 0 4px 12px rgba(177, 109, 128, 0.25);
+    }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+    @media (min-width: 768px) {
+      .work-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .work-card.full-span {
+        grid-column: span 2;
+      }
+    }
+
+    .work-card {
+      background-color: var(--offwhite);
+      border: 1px solid var(--border-blush);
+      border-radius: 1rem;
+      padding: 1.65rem;
+      box-shadow: var(--shadow-editorial);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .work-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-editorial-hover);
+    }
+    .work-card.hidden-card {
+      display: none;
+    }
+    .card-meta-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+    }
+    .card-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background-color: var(--blush);
+      color: var(--burgundy);
+      border: 1px solid var(--border-blush);
+    }
+    .card-readtime {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: rgba(88, 9, 43, 0.7);
+    }
+    .card-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      line-height: 1.3;
+    }
+    .work-card.full-span .card-title {
+      font-size: 1.6rem;
+    }
+    .card-skills {
+      margin-top: 0.5rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--dusty-rose);
+      letter-spacing: 0.02em;
+    }
+    .case-snapshot {
+      margin-top: 1.1rem;
+      padding: 1rem;
+      border-radius: 0.75rem;
+      background-color: rgba(247, 222, 215, 0.38);
+      border: 1px solid rgba(235, 196, 197, 0.85);
+      font-size: 0.84rem;
+    }
+    .snap-label {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--dusty-rose);
+      margin-bottom: 0.2rem;
+    }
+    .snap-label.burgundy {
+      color: var(--burgundy);
+    }
+    .snap-divider {
+      margin-top: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid rgba(235, 196, 197, 0.7);
+    }
+
+    /* Interactive Before/After Box */
+    .audit-box {
+      margin-top: 1.25rem;
+      border-radius: 0.85rem;
+      border: 1px solid var(--border-blush);
+      background-color: rgba(247, 222, 215, 0.45);
+      padding: 1.15rem;
+    }
+    .audit-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid rgba(235, 196, 197, 0.85);
+    }
+    .audit-toolbar-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--burgundy);
+    }
+    .toggle-pill-group {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.25rem;
+      border-radius: 9999px;
+      background-color: var(--offwhite);
+      border: 1px solid var(--border-blush);
+    }
+    .toggle-btn {
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: rgba(88, 9, 43, 0.75);
+      transition: all 0.2s ease;
+    }
+    .toggle-btn.active-after {
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+    }
+    .toggle-btn.active-before {
+      background-color: var(--burgundy);
+      color: #ffffff;
+    }
+    .audit-content {
+      margin-top: 1rem;
+      transition: opacity 0.2s ease;
+    }
+    .audit-state-tag {
+      display: inline-block;
+      padding: 0.2rem 0.65rem;
+      border-radius: 0.375rem;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+      margin-bottom: 0.5rem;
+    }
+    .audit-state-tag.before-style {
+      background-color: rgba(88, 9, 43, 0.14);
+      color: var(--burgundy);
+    }
+    .audit-quote {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.08rem;
+      font-style: italic;
+      color: var(--burgundy);
+      line-height: 1.6;
+    }
+    .audit-diagnosis {
+      margin-top: 0.65rem;
+      font-size: 0.84rem;
+      color: rgba(88, 9, 43, 0.82);
+    }
+
+    .card-footer {
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(235, 196, 197, 0.75);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .card-note {
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: rgba(88, 9, 43, 0.75);
+    }
+    .read-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.55rem 1.15rem;
+      border-radius: 9999px;
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .read-btn:hover {
+      background-color: var(--dusty-rose-dark);
+    }
+
+    /* Experience Section */
+    .section-experience {
+      padding-top: 4rem;
+      padding-bottom: 4.5rem;
+      border-top: 1px solid var(--border-blush);
+      background-color: rgba(255, 253, 252, 0.55);
+    }
+    .exp-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    @media (min-width: 640px) {
+      .exp-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .exp-card {
+      padding: 1.5rem;
+      border-radius: 1rem;
+      background-color: var(--offwhite);
+      border: 1px solid var(--border-blush);
+    }
+    .exp-period {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--dusty-rose);
+    }
+    .exp-role {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      margin-top: 0.25rem;
+    }
+    .exp-desc {
+      font-size: 0.875rem;
+      color: rgba(88, 9, 43, 0.82);
+      margin-top: 0.5rem;
+      line-height: 1.65;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding-top: 4.25rem;
+      padding-bottom: 4.25rem;
+      border-top: 1px solid var(--border-blush);
+      background-color: var(--offwhite);
+      text-align: center;
+    }
+    .footer-inner {
+      max-width: 52rem;
+      margin: 0 auto;
+    }
+    .footer-pill {
+      display: inline-block;
+      padding: 0.3rem 0.9rem;
+      border-radius: 9999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      background-color: var(--blush);
+      color: var(--burgundy);
+      border: 1px solid var(--border-blush);
+    }
+    .footer-heading {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      margin-top: 1.25rem;
+      line-height: 1.22;
+    }
+    @media (min-width: 640px) {
+      .footer-heading {
+        font-size: 2.75rem;
+      }
+    }
+    .footer-heading span {
+      font-style: italic;
+      color: var(--dusty-rose);
+    }
+    .footer-sub {
+      margin: 1rem auto 0 auto;
+      max-width: 40rem;
+      font-size: 0.95rem;
+      color: rgba(88, 9, 43, 0.82);
+      line-height: 1.65;
+    }
+    .footer-actions {
+      margin-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+    }
+    .footer-bottom {
+      margin-top: 3rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid rgba(235, 196, 197, 0.8);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.78rem;
+      color: rgba(88, 9, 43, 0.72);
+    }
+    @media (min-width: 640px) {
+      .footer-bottom {
+        flex-direction: row;
+      }
+    }
+
+    /* Reading Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      background-color: rgba(88, 9, 43, 0.62);
+      backdrop-filter: blur(4px);
+    }
+    .modal-overlay.open {
+      display: flex;
+    }
+    .modal-dialog {
+      width: 100%;
+      max-width: 48rem;
+      max-height: 88vh;
+      background-color: var(--offwhite);
+      border: 1px solid var(--border-blush);
+      border-radius: 1rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .modal-progress-track {
+      height: 4px;
+      width: 100%;
+      background-color: rgba(247, 222, 215, 0.7);
+      flex-shrink: 0;
+    }
+    .modal-progress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--dusty-rose);
+      transition: width 0.1s ease-out;
+    }
+    .modal-header {
+      padding: 1.25rem 1.75rem;
+      border-bottom: 1px solid var(--border-blush);
+      background-color: rgba(247, 222, 215, 0.4);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-shrink: 0;
+    }
+    .modal-meta {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--dusty-rose);
+    }
+    .modal-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      margin-top: 0.35rem;
+      line-height: 1.25;
+    }
+    .modal-subtitle {
+      font-size: 0.82rem;
+      color: rgba(88, 9, 43, 0.78);
+      margin-top: 0.25rem;
+    }
+    .modal-close-btn {
+      padding: 0.55rem;
+      border-radius: 9999px;
+      background-color: var(--offwhite);
+      border: 1px solid var(--border-blush);
+      color: var(--burgundy);
+      flex-shrink: 0;
+    }
+    .modal-close-btn:hover {
+      border-color: var(--dusty-rose);
+      color: var(--dusty-rose);
+    }
+    .modal-body {
+      padding: 1.75rem 2rem;
+      overflow-y: auto;
+      font-size: 0.96rem;
+      line-height: 1.78;
+      color: rgba(88, 9, 43, 0.9);
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+    .modal-body h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      margin-top: 0.4rem;
+    }
+    .modal-body ul {
+      padding-left: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .modal-callout {
+      padding: 1rem 1.15rem;
+      border-radius: 0.75rem;
+      background-color: rgba(247, 222, 215, 0.5);
+      border: 1px solid var(--border-blush);
+    }
+    .modal-table-wrap {
+      overflow-x: auto;
+      border-radius: 0.75rem;
+      border: 1px solid var(--border-blush);
+    }
+    .modal-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.85rem;
+    }
+    .modal-table th {
+      background-color: rgba(247, 222, 215, 0.75);
+      padding: 0.75rem;
+      border-bottom: 1px solid var(--border-blush);
+      font-weight: 700;
+    }
+    .modal-table td {
+      padding: 0.75rem;
+      border-bottom: 1px solid rgba(235, 196, 197, 0.6);
+    }
+    .modal-phases {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+    @media (min-width: 640px) {
+      .modal-phases {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .modal-phase-box {
+      padding: 0.9rem;
+      border-radius: 0.75rem;
+      background-color: rgba(247, 222, 215, 0.35);
+      border: 1px solid var(--border-blush);
+      font-size: 0.84rem;
+    }
+    .modal-compare {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.9rem;
+    }
+    @media (min-width: 640px) {
+      .modal-compare {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .modal-footer {
+      padding: 1rem 1.75rem;
+      border-top: 1px solid var(--border-blush);
+      background-color: rgba(247, 222, 215, 0.32);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Editorial Reading Progress Bar -->
+  <div class="progress-track">
+    <div id="readingProgressBar" class="progress-fill"></div>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header" id="mainHeader">
+    <div class="container header-inner">
+      <a href="#" class="brand-logo">Zainab Sansa</a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#featured-work">Portfolio &amp; Strategy</a>
+        <a href="#pillars">Capabilities</a>
+        <a href="#experience">Resume &amp; Track Record</a>
+        <a href="#contact-footer">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://www.linkedin.com/in/zainab-sansa/" target="_blank" rel="noopener noreferrer" class="linkedin-pill">
+          <span>LinkedIn</span>
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+        </a>
+        <button id="mobileMenuBtn" type="button" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="Toggle navigation menu" class="mobile-menu-btn">
+          <svg id="menuIconOpen" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg id="menuIconClose" width="20" height="20" style="display:none;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileNavDrawer" class="mobile-drawer">
+      <a href="#featured-work" onclick="closeMobileMenu()">Portfolio &amp; Strategy</a>
+      <a href="#pillars" onclick="closeMobileMenu()">Capabilities</a>
+      <a href="#experience" onclick="closeMobileMenu()">Resume &amp; Track Record</a>
+      <a href="#contact-footer" onclick="closeMobileMenu()" style="color: var(--dusty-rose);">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-banner">
+      <div class="container">
+        <span class="eyebrow">Lagos, Nigeria &bull; Open to Remote &amp; Hybrid Roles</span>
+        <h1 class="hero-title">
+          Marketing and Communications | Brand Strategist | Content Marketing
+        </h1>
+      </div>
+    </div>
+
+    <div class="hero-body">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Column: Narrative Bio & CTAs -->
+          <div>
+            <p class="hero-lead">
+              Most brands don’t have a product problem. They have a translation problem.
+            </p>
+            <p class="hero-sub">
+              Great products get ignored every day because their messaging sounds like an internal spec sheet instead of a human story. Backed by an analytical <strong>B.Sc. Chemistry</strong> foundation and two years across tech, public health, skincare, and consumer brands, I turn complex features into clear strategy, sharp positioning, and stories people actually remember—and buy from.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#featured-work" class="btn-primary">
+                <span>Explore Strategy &amp; Work</span>
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+
+              <a href="Zainab_Sansa_CV.pdf" download="Zainab_Sansa_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <svg width="16" height="16" style="color: var(--dusty-rose);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
+                <span>Download CV</span>
+              </a>
+
+              <button id="copyEmailHeroBtn" type="button" onclick="copyEmailAddress('copyEmailHeroBtn', 'copyEmailHeroText')" class="btn-secondary">
+                <svg width="16" height="16" style="color: var(--dusty-rose);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <span id="copyEmailHeroText">Copy Email</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Editorial Portrait & Strategy Dossier -->
+          <div>
+            <div class="dossier-card">
+              <div class="portrait-header">
+                <div class="portrait-ring">
+                  <img
+                    src="headshot.jpg"
+                    alt="Zainab Sansa — Content Marketing Strategist and Brand Storyteller"
+                    class="portrait-img"
+                    onerror="this.style.display='none'; document.getElementById('headshotFallback').classList.add('show');"
+                  />
+                  <div id="headshotFallback" class="portrait-fallback">ZS</div>
+                  <span class="status-dot" title="Available for opportunities"></span>
+                </div>
+
+                <p class="dossier-name">Zainab Sansa</p>
+                <p class="dossier-role">Strategist &amp; Brand Storyteller</p>
+                <span class="status-badge">Available for Roles &amp; Projects</span>
+              </div>
+
+              <div class="dossier-list">
+                <div class="dossier-row">
+                  <span class="dossier-label">Core Focus</span>
+                  <span class="dossier-value">Content Strategy, Audits &amp; Narratives</span>
+                </div>
+                <div class="dossier-row">
+                  <span class="dossier-label">Industries</span>
+                  <span class="dossier-value">B2B SaaS, Health, Skincare &amp; Consumer</span>
+                </div>
+                <div class="dossier-row">
+                  <span class="dossier-label">Academic Edge</span>
+                  <span class="dossier-value">B.Sc. Chemistry (Research Rigor)</span>
+                </div>
+                <div class="dossier-row">
+                  <span class="dossier-label">Community Reach</span>
+                  <span class="dossier-value">2,000+ Tech Builders (DevFest)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Column Strategy Pillars Section -->
+  <section id="pillars" class="section-pillars">
+    <div class="container">
+      <div class="reveal-on-scroll section-header-center">
+        <h2 class="section-title">content, social and strategy</h2>
+        <p class="section-desc">How I connect market research, editorial systems, and persuasive copy to move business metrics.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="reveal-on-scroll pillar-card">
+          <div class="pillar-top">
+            <span class="pillar-num">01 &bull; Strategy</span>
+            <span class="pillar-icon">S</span>
+          </div>
+          <h3 class="pillar-title">Brand &amp; Positioning</h3>
+          <p class="pillar-text">
+            I combine audience research, competitor teardowns, and messaging audits to uncover why customers hesitate and sharpen how your brand stands out.
+          </p>
+        </div>
+
+        <div class="reveal-on-scroll pillar-card">
+          <div class="pillar-top">
+            <span class="pillar-num">02 &bull; Systems</span>
+            <span class="pillar-icon">C</span>
+          </div>
+          <h3 class="pillar-title">Editorial &amp; Content Calendars</h3>
+          <p class="pillar-text">
+            I build repeatable 30-to-90-day content architectures, recurring short-form video series, and structured creative briefs that align writers and designers.
+          </p>
+        </div>
+
+        <div class="reveal-on-scroll pillar-card">
+          <div class="pillar-top">
+            <span class="pillar-num">03 &bull; Execution</span>
+            <span class="pillar-icon">W</span>
+          </div>
+          <h3 class="pillar-title">Content that Connects</h3>
+          <p class="pillar-text">
+            I break down complex B2B SaaS, health, and consumer value propositions into high-converting landing pages, LinkedIn thought leadership, and campaign scripts.
+          </p>
+        </div>
+      </div>
+
+      <!-- How I Measure Impact Strip -->
+      <div class="reveal-on-scroll impact-strip">
+        <div class="impact-header">
+          <div>
+            <span class="eyebrow" style="margin-bottom: 0.25rem;">Commercial Accountability</span>
+            <h3 class="impact-title">How I Measure Content Impact</h3>
+          </div>
+          <p class="impact-caption">
+            Likes don’t pay bills. Every campaign is tied to a clear funnel goal before a single word is written.
+          </p>
+        </div>
+
+        <div class="impact-grid">
+          <div class="impact-stage">
+            <span class="impact-stage-kicker">Stage 01 &bull; Awareness</span>
+            <h4 class="impact-stage-question">Did it earn real attention?</h4>
+            <p class="impact-stage-metrics">
+              Measured through <strong>3-second hook retention, watch time, completion rate, and non-follower reach</strong>—proving the angle stopped the scroll.
+            </p>
+          </div>
+
+          <div class="impact-stage">
+            <span class="impact-stage-kicker">Stage 02 &bull; Authority</span>
+            <h4 class="impact-stage-question">Did it build buyer trust?</h4>
+            <p class="impact-stage-metrics">
+              Measured through <strong>saves, WhatsApp/DM shares, and high-intent comment quality</strong> (people tagging decision-makers or asking practical questions).
+            </p>
+          </div>
+
+          <div class="impact-stage">
+            <span class="impact-stage-kicker">Stage 03 &bull; Revenue</span>
+            <h4 class="impact-stage-question">Did it drive action?</h4>
+            <p class="impact-stage-metrics">
+              Measured through <strong>qualified link clicks, product-page conversions, DMs, event sign-ups, and sales inquiries</strong> generated by the narrative.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Work & Strategy Notes Section -->
+  <section id="featured-work" class="section-work">
+    <div class="container">
+      <div class="reveal-on-scroll section-header-center">
+        <span class="eyebrow">Case Studies, Strategy Notes &amp; Copy</span>
+        <h2 class="section-title">featured work</h2>
+        <p class="section-desc">
+          Each project documents the business problem, research methodology, strategic solution, and final execution. Filter by discipline or open any case study in full.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div id="filterTabs" class="reveal-on-scroll filter-bar" role="tablist" aria-label="Filter portfolio work by category">
+        <button type="button" data-filter="All Work" class="filter-tab active">All Work</button>
+        <button type="button" data-filter="Strategy Notes" class="filter-tab">Strategy Notes &amp; Calendars</button>
+        <button type="button" data-filter="Website Audits" class="filter-tab">Website Audits</button>
+        <button type="button" data-filter="B2B Storytelling" class="filter-tab">B2B Storytelling</button>
+        <button type="button" data-filter="Brand Breakdowns" class="filter-tab">Brand Breakdowns</button>
+      </div>
+
+      <!-- 2-Column Project & Case Study Grid -->
+      <div id="writingGrid" class="work-grid"></div>
+    </div>
+  </section>
+
+  <!-- Experience & Track Record Section -->
+  <section id="experience" class="section-experience">
+    <div class="container">
+      <div class="reveal-on-scroll">
+        <span class="eyebrow">Background &amp; Track Record</span>
+        <h2 class="section-title">Where I’ve Built &amp; Shipped</h2>
+      </div>
+
+      <div class="exp-grid">
+        <div class="reveal-on-scroll exp-card">
+          <span class="exp-period">2025 – 2026 &bull; Tech Ecosystem</span>
+          <h3 class="exp-role">GDG Ilorin DevFest: Marketing Team</h3>
+          <p class="exp-desc">
+            Shaped speaker spotlights, promotional copy, and real-time multi-channel storytelling across LinkedIn, Instagram, and X, engaging 2,000+ developers, designers, and founders.
+          </p>
+        </div>
+
+        <div class="reveal-on-scroll exp-card">
+          <span class="exp-period">2024 – 2025 &bull; Public Health</span>
+          <h3 class="exp-role">Cytobiz Medicals: Content &amp; Social Manager</h3>
+          <p class="exp-desc">
+            Translated complex public and environmental health topics into clear educational series across main corporate and specialized sub-pages while maintaining credible brand voices.
+          </p>
+        </div>
+
+        <div class="reveal-on-scroll exp-card">
+          <span class="exp-period">2024 – 2025 &bull; Leadership</span>
+          <h3 class="exp-role">Hult Prize UNILORIN: Content Team Lead</h3>
+          <p class="exp-desc">
+            Directed multi-platform campaign themes that drove program visibility and registrations, leading a student content team through creative briefs and launch deadlines.
+          </p>
+        </div>
+
+        <div class="reveal-on-scroll exp-card">
+          <span class="exp-period">2024 &bull; Startups &amp; Media</span>
+          <h3 class="exp-role">Akédé &amp; Lorenzo TV: Content Strategist</h3>
+          <p class="exp-desc">
+            Crafted audience-focused startup ecosystem narratives, scroll-stopping hooks, and reliable multi-platform publishing calendars across four major social channels.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Contact CTA -->
+  <footer id="contact-footer" class="site-footer">
+    <div class="container">
+      <div class="reveal-on-scroll footer-inner">
+        <span class="footer-pill">Let’s Collaborate</span>
+
+        <h2 class="footer-heading">
+          Looking for a <span>content marketing strategist</span> and brand storyteller who turns complex ideas into clear growth?
+        </h2>
+
+        <p class="footer-sub">
+          Available for full-time, contract, and brand storytelling roles. Whether your team needs sharper product positioning, multi-channel campaign direction, or high-converting content execution, reach out directly via LinkedIn or copy my email below.
+        </p>
+
+        <div class="footer-actions">
+          <a href="https://www.linkedin.com/in/zainab-sansa/" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            <span>Connect on LinkedIn</span>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+          </a>
+
+          <button id="copyEmailFooterBtn" type="button" onclick="copyEmailAddress('copyEmailFooterBtn', 'copyEmailFooterText')" class="btn-secondary" style="background-color: rgba(247, 222, 215, 0.7);">
+            <svg width="16" height="16" style="color: var(--dusty-rose);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span id="copyEmailFooterText">Copy Email: zainabsansa03@gmail.com</span>
+          </button>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Zainab Sansa. Content Marketing Strategist &amp; Brand Storyteller.</p>
+          <div>
+            <a href="https://www.linkedin.com/in/zainab-sansa/" target="_blank" rel="noopener noreferrer" style="font-weight: 600;">linkedin.com/in/zainab-sansa/</a>
+            <span> &bull; Lagos, Nigeria</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Piece Scrollable Case Study & Strategy Modal -->
+  <div id="readingModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-progress-track">
+        <div id="modalScrollProgress" class="modal-progress-fill"></div>
+      </div>
+
+      <div class="modal-header">
+        <div>
+          <div class="modal-meta">
+            <span id="modalCategory">Category</span> &bull; <span id="modalReadTime">3 min read</span>
+          </div>
+          <h3 id="modalTitle" class="modal-title">Piece Title</h3>
+          <p id="modalSubtitle" class="modal-subtitle">Subtitle / Context</p>
+        </div>
+        <button type="button" onclick="closeReadingModal()" aria-label="Close reading view" class="modal-close-btn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div id="modalBody" class="modal-body"></div>
+
+      <div class="modal-footer">
+        <span style="font-size: 0.78rem; font-weight: 500; color: rgba(88, 9, 43, 0.75);">Strategy &amp; Execution by Zainab Sansa</span>
+        <div style="display: flex; align-items: center; gap: 0.65rem;">
+          <button type="button" onclick="closeReadingModal()" class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.78rem;">
+            Back to Portfolio
+          </button>
+          <a href="#contact-footer" onclick="closeReadingModal()" class="btn-primary" style="padding: 0.5rem 1rem; font-size: 0.78rem;">
+            Discuss Similar Strategy
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Portfolio Engine -->
+  <script>
+    const PORTFOLIO_PROJECTS = [
+      {
+        id: 'paint-brand-strategy',
+        category: 'Strategy Notes',
+        deliverableTag: 'Strategy Note & Content Calendar',
+        skillsLine: 'Social Media Strategy • Audience Research • Campaign Direction • Content Calendar',
+        readTime: '4 min read',
+        featuredFullWidth: false,
+        title: 'Turning a Commodity Paint Manufacturer into a High-Trust Brand',
+        problemSnap: 'High-quality paint treated as "just another brand" with low engagement among contractors, artisans, and homeowners.',
+        solutionSnap: '3-pillar content engine combining live durability torture tests, artisan UGC spotlights, and shade-accuracy cheat sheets.',
+        footerNote: 'Includes 3-Pillar Strategy + Weekly Calendar',
+        hasAuditToggle: false,
+        fullSubtitle: 'Strategy Case Study • Audience Segmentation, Content Pillars & Weekly Rollout Calendar',
+        fullBody: `
+          <div class="modal-callout">
+            <span class="snap-label">1. The Problem &amp; Market Diagnosis</span>
+            <p>A Nigerian paint manufacturer produced superior, weather-shielding paint, yet their social media read like a static product catalog. Engagement was flat because Nigerian homeowners and contractors are deeply skeptical of generic "high quality" claims after being burned by watered-down products that peel or chalk during rainy season.</p>
+          </div>
+
+          <h4>2. Research &amp; Audience Insight</h4>
+          <p>Instead of speaking only to end buyers, I segmented the decision-making chain into three distinct groups: <strong>homeowners</strong> (who fear costly repainting), <strong>contractors</strong> (who want reliable coverage), and <strong>painters/artisans</strong> (the overlooked gatekeepers standing in paint shops recommending which bucket to buy).</p>
+
+          <h4>3. The 3-Pillar Content Strategy</h4>
+          <ul>
+            <li><strong>Pillar 1 — “The Damp Wall &amp; Rainy Season Torture Test” (Proof Over Claims):</strong> Unscripted 30–45s Reels filmed on real POP/cement sites scrubbing red palm oil and soot off matte walls and blasting painted blocks with high-pressure water.</li>
+            <li><strong>Pillar 2 — “No Filter, Just Finish” (Artisan UGC &amp; Gatekeeper Loyalty):</strong> Bi-weekly painter spotlight challenge rewarding raw, daylight before-and-after wall transformations with free buckets, work gear, and tag visibility to win new clients.</li>
+            <li><strong>Pillar 3 — “What My Painter Mixed vs. What I Ordered” (Save-Worthy Color Authority):</strong> Relatable renovation skits paired with 4-slide undertone cheat sheets (how Lagos afternoon sun vs. indoor warm bulbs shifts paint shades).</li>
+          </ul>
+
+          <h4>4. Sample Weekly Editorial Rhythm</h4>
+          <div class="modal-table-wrap">
+            <table class="modal-table">
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>Content Pillar</th>
+                  <th>Format &amp; Goal</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Monday</strong></td>
+                  <td>Color &amp; Undertone Authority</td>
+                  <td>4-Slide Saveable Cheat Sheet Carousel (Homeowners)</td>
+                </tr>
+                <tr>
+                  <td><strong>Wednesday</strong></td>
+                  <td>Rainy Season Torture Test</td>
+                  <td>35s Split-Screen Reel/TikTok (Proof &amp; WhatsApp Shares)</td>
+                </tr>
+                <tr>
+                  <td><strong>Friday</strong></td>
+                  <td>Artisan of the Week Spotlight</td>
+                  <td>UGC Transformation Reel + Phone Contact Tag (Artisan Loyalty)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `
+      },
+      {
+        id: 'wdrbe-proposal',
+        category: 'Strategy Notes',
+        deliverableTag: '90-Day Editorial & SEO/GEO Plan',
+        skillsLine: 'Content Architecture • SEO & GEO Strategy • Funnel Mapping • KPI Framework',
+        readTime: '4 min read',
+        featuredFullWidth: false,
+        title: 'Wdrbe: 30-60-90 Day Editorial Growth & Search Discovery Strategy',
+        problemSnap: 'How to drive organic discovery and app adoption for a digital wardrobe & resale platform before users ever download the app.',
+        solutionSnap: 'Full-funnel "Wardrobe Intelligence" editorial system spanning SEO/GEO guides, short-form demos, and lifecycle email.',
+        footerNote: 'Includes 30-60-90 Roadmap & Channel Matrix',
+        hasAuditToggle: false,
+        fullSubtitle: 'Wdrbe • Content Marketing Strategy, Search Discovery (SEO/GEO) & Phased Rollout',
+        fullBody: `
+          <div class="modal-callout">
+            <span class="snap-label">1. Strategic Thesis: Utility Before Download</span>
+            <p>Wdrbe sits at the intersection of wardrobe organization, AI-assisted styling, and resale. Instead of leading with loud feature announcements, the central editorial idea is practical: <strong>help people get more wear, clarity, and value from clothes they already own.</strong></p>
+          </div>
+
+          <h4>2. Multi-Channel Editorial Architecture</h4>
+          <ul>
+            <li><strong>Website &amp; Search (SEO + GEO):</strong> Structured, direct answers to high-intent wardrobe organization, capsule styling, and cost-per-wear questions built to rank in search and AI answer engines.</li>
+            <li><strong>Short-Form Social (Instagram &amp; TikTok):</strong> Outcome-first visual comparisons showing outfit-planning friction before and after digital cataloging.</li>
+            <li><strong>Email &amp; Lifecycle Retention:</strong> Weekly wardrobe prompts that guide subscribers from passive readers to active cataloging and resale listings.</li>
+          </ul>
+
+          <h4>3. Phased 30-60-90 Day Implementation Plan</h4>
+          <div class="modal-phases">
+            <div class="modal-phase-box">
+              <span class="snap-label">Days 1–30: Foundation</span>
+              <p>Audit existing content, lock 4 core editorial pillars, establish voice checks, and ship first search cluster.</p>
+            </div>
+            <div class="modal-phase-box">
+              <span class="snap-label">Days 31–60: Distribution</span>
+              <p>Launch recurring short-form video series, repurpose guides into social carousels, and A/B test feature vs. outcome hooks.</p>
+            </div>
+            <div class="modal-phase-box">
+              <span class="snap-label">Days 61–90: Optimization</span>
+              <p>Review baseline conversion signals (product visits, signups, activation) and double down on top-converting entry points.</p>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 'uncover-audit',
+        category: 'Website Audits',
+        deliverableTag: 'Website Conversion Audit',
+        skillsLine: 'Conversion Copywriting • UX Messaging Audit • Buyer Psychology • Rewrite',
+        readTime: '3 min read',
+        featuredFullWidth: true,
+        title: 'Uncover Skincare: Landing Page Messaging Audit & Outcome-Led Rewrite',
+        problemSnap: 'Clinical ingredient jargon ("humectants", "broad-spectrum UV filters") failed to answer how the product performs in real daily heat.',
+        solutionSnap: 'Rewrote hero product copy around Lagos humidity, zero white cast, and dark spot protection to remove purchase hesitation.',
+        footerNote: 'Interactive Before/After Toggle Below',
+        hasAuditToggle: true,
+        auditBefore: {
+          label: 'Original Ingredient-Heavy Copy (Before)',
+          quote: '“Formulated with lightweight humectants and broad-spectrum UV filters to support skin barrier health without residue.”',
+          diagnosis: 'Diagnostic Note: Focuses on formulation mechanics ("humectants", "UV filters") rather than the buyer’s daily lived experience in hot, humid weather.'
+        },
+        auditAfter: {
+          label: 'Strategic Conversion Rewrite (After)',
+          quote: '“Lightweight daily sun protection built for Lagos heat and humidity. Zero white cast, zero midday grease, and real protection against dark spots so your skin stays calm from morning traffic to evening.”',
+          diagnosis: 'Strategic Impact: Anchors the product in an immediate, relatable setting ("Lagos heat", "morning traffic") and directly removes top buyer objections (white cast, grease, dark spots).'
+        },
+        fullSubtitle: 'Conversion Audit Case Study: Uncover Skincare • Turning Technical Features into Buyer Conviction',
+        fullBody: `
+          <div class="modal-callout">
+            <span class="snap-label">1. The Business Objective</span>
+            <p>Increase product page conversion rates by helping everyday skincare shoppers immediately see how Uncover’s daily sunscreen solves their real-world skin concerns without needing a dermatology dictionary.</p>
+          </div>
+          <h4>2. Where Shoppers Were Dropping Off</h4>
+          <ul>
+            <li><strong>Missing Climate Context:</strong> Wearing sunscreen in temperate weather feels completely different from wearing it in Lagos heat and humidity.</li>
+            <li><strong>Unaddressed Melanin-Skin Objections:</strong> Two fears dominate sunscreen purchases: leaving a chalky white cast and feeling greasy by noon.</li>
+            <li><strong>Abstract Payoff:</strong> "Supports skin barrier health" sounds clinical; preventing stubborn dark spots is an urgent, tangible desire.</li>
+          </ul>
+          <h4>3. Side-by-Side Copy Transformation</h4>
+          <div class="modal-compare">
+            <div class="modal-phase-box">
+              <span class="snap-label burgundy">Before (Feature-Led)</span>
+              <p style="font-style: italic; margin-top: 0.4rem;">“Formulated with lightweight humectants and broad-spectrum UV filters to support skin barrier health without residue.”</p>
+            </div>
+            <div class="modal-callout" style="border-color: var(--dusty-rose);">
+              <span class="snap-label">After (Outcome-Led)</span>
+              <p style="font-weight: 500; margin-top: 0.4rem;">“Lightweight daily sun protection built for Lagos heat and humidity. Zero white cast, zero midday grease, and real protection against dark spots so your skin stays calm from morning traffic to evening.”</p>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 'seamless-b2b',
+        category: 'B2B Storytelling',
+        deliverableTag: 'B2B Product Narrative & LinkedIn',
+        skillsLine: 'B2B SaaS Positioning • Ecosystem Storytelling • Executive Outreach • LinkedIn',
+        readTime: '4 min read',
+        featuredFullWidth: false,
+        title: 'Seamless Technologies: Multi-Product Ecosystem Narrative & B2B Distribution',
+        problemSnap: 'Communicating an expansion from HR software into embedded finance (Breeze) and frontline operations (BWOP) without technical bloat.',
+        solutionSnap: 'Human-centered storytelling connecting manual workflow bottlenecks and mid-month employee financial stress to clear business outcomes.',
+        footerNote: 'Includes LinkedIn Hook + Breeze Product Story',
+        hasAuditToggle: false,
+        fullSubtitle: 'Seamless Technologies • Multi-Product Ecosystem Storytelling & LinkedIn Distribution',
+        fullBody: `
+          <div class="modal-callout">
+            <span class="snap-label">Strategic Context</span>
+            <p>As Seamless evolved into Seamless Technologies, expanding into embedded finance with <strong>Breeze</strong> and frontline operations with <strong>BWOP</strong>, the storytelling opportunity was helping everyday employers and non-desk workers immediately see how these tools fit into daily life.</p>
+          </div>
+          <h4>LinkedIn Distribution Sample (Founders &amp; Operations Leads)</h4>
+          <div class="modal-phase-box" style="display:flex; flex-direction:column; gap:0.65rem;">
+            <p>Your team is not slow. They are just spending four hours every Friday copying numbers between three tabs that should have talked to each other on Monday.</p>
+            <p>Most growing businesses do not have a talent problem; they have a manual workflow bottleneck.</p>
+            <p>When routine invoicing, approvals, and status updates run automatically in the background, your best people actually get time to think, sell, and build.</p>
+            <p><strong>Fix the system, and the speed follows.</strong></p>
+          </div>
+          <h4>Product Narrative: Solving Mid-Month Financial Stress with Breeze</h4>
+          <p>Instead of abstract fintech terms like "liquidity infrastructure," framing Breeze around the 18th of the month, when an unexpected medical bill or school fee hits twelve days before payday, shows employers how earned-wage access boosts retention without straining company cash flow.</p>
+        `
+      },
+      {
+        id: 'dang-breakdown',
+        category: 'Brand Breakdowns',
+        deliverableTag: 'Brand Teardown',
+        skillsLine: 'Brand Strategy • Community-Led Growth • Narrative Teardown • Positioning',
+        readTime: '3 min read',
+        featuredFullWidth: false,
+        title: 'Brand Teardown: How DANG! Lifestyle Built Community Trust Before Selling SKUs',
+        problemSnap: 'Why most consumer brands struggle with cold product launches while DANG! Lifestyle turns drops into shared community milestones.',
+        solutionSnap: 'Deconstructed their community-first sequence, founder vulnerability, and unscripted social proof into repeatable growth lessons.',
+        footerNote: 'Full Brand Teardown & Strategic Lessons',
+        hasAuditToggle: false,
+        fullSubtitle: 'Brand Positioning Teardown • Community-First Storytelling vs. Product-First Ads',
+        fullBody: `
+          <p>Most skincare and lifestyle brands start with a product formula and try to force a story around it after packaging arrives. <strong>DANG! Lifestyle</strong> inverted that sequence, and that decision explains why their launches convert without feeling like cold ads.</p>
+          <h4>1. Community Resonance Preceded the Product</h4>
+          <p>Born out of the <em>Diary of a Naija Girl (DANG)</em> storytelling community, the brand spent years building honest conversations and emotional trust with Nigerian women before launching a single candle or skincare bottle.</p>
+          <h4>2. Real Skin Journeys Over Sterile Studio Polish</h4>
+          <p>Rather than hiding behind clinical ingredient jargon, they anchor messaging in real skin journeys, founder candor, community product testing, and intentional self-care for melanin-rich skin.</p>
+          <h4>3. Strategic Takeaway for Brands</h4>
+          <p>When an audience already recognizes their own voice inside your brand’s content, every product release feels like a shared milestone rather than an interruption.</p>
+        `
+      },
+      {
+        id: 'disappearing-act',
+        category: 'Brand Breakdowns',
+        deliverableTag: 'Campaign Concept & Video Series',
+        skillsLine: 'Creative Direction • Short-Form Scripting • Pattern-Interrupt Hooks • Packaging',
+        readTime: '3 min read',
+        featuredFullWidth: false,
+        title: '“The Disappearing Act”: Pattern-Interrupt Consumer Campaign & Reels Series',
+        problemSnap: 'Everyday lip care brands blend into repetitive studio swatches and generic "24-hour hydration" claims audiences scroll past.',
+        solutionSnap: 'Built a low-budget campaign and short-form Reels series ("Where Did It Go This Time?") around losing lip balm before finishing it.',
+        footerNote: 'Includes Reels Hook + Packaging Micro-Copy',
+        hasAuditToggle: false,
+        fullSubtitle: 'Creative Campaign Direction • Short-Form Video Hooks & Packaging Copy',
+        fullBody: `
+          <div class="modal-callout">
+            <span class="snap-label">The Consumer Truth</span>
+            <p>People rarely lose a lip balm because they dislike it; they lose it because it disappears into handbags, trouser pockets, and car seats right before they finish it.</p>
+          </div>
+          <h4>Recurring Short-Form Series: “Where Did It Go This Time?”</h4>
+          <div class="modal-phase-box">
+            <span class="snap-label">Episode 1 Hook (0:00 – 0:04)</span>
+            <p style="font-style: italic; margin-top: 0.35rem;">“You have never actually finished a lip balm in your life. It just enters another dimension around week three. Meet the one you will actually guard with your life.”</p>
+          </div>
+          <h4>Packaging &amp; Social Micro-Copy</h4>
+          <p><strong>“Fits in your smallest bag. Survives Harmattan lips. Just try not to lend it to your friend ‘for two seconds.’”</strong></p>
+        `
+      }
+    ];
+
+    let currentAuditMode = 'after';
+
+    function renderPortfolioCards() {
+      const grid = document.getElementById('writingGrid');
+      if (!grid) return;
+
+      grid.innerHTML = PORTFOLIO_PROJECTS.map((item) => {
+        const spanClass = item.featuredFullWidth ? 'full-span' : '';
+
+        const middleContent = item.hasAuditToggle ? `
+          <div class="audit-box">
+            <div class="audit-toolbar">
+              <span class="audit-toolbar-title">Interactive Copy Comparison</span>
+              <div class="toggle-pill-group" role="group" aria-label="Toggle between original and rewritten website copy">
+                <button type="button" id="btnBefore" onclick="toggleAuditCopy('before')" class="toggle-btn">
+                  Before (Original)
+                </button>
+                <button type="button" id="btnAfter" onclick="toggleAuditCopy('after')" class="toggle-btn active-after">
+                  After (My Rewrite)
+                </button>
+              </div>
+            </div>
+
+            <div id="auditCopyDisplay" class="audit-content">
+              <span id="auditStateBadge" class="audit-state-tag">
+                ${item.auditAfter.label}
+              </span>
+              <blockquote id="auditQuoteText" class="audit-quote">
+                ${item.auditAfter.quote}
+              </blockquote>
+              <p id="auditDiagnosisText" class="audit-diagnosis">
+                ${item.auditAfter.diagnosis}
+              </p>
+            </div>
+          </div>
+        ` : `
+          <div class="case-snapshot">
+            <div>
+              <span class="snap-label">The Problem</span>
+              <p>${item.problemSnap}</p>
+            </div>
+            <div class="snap-divider">
+              <span class="snap-label burgundy">Strategic Solution</span>
+              <p style="font-weight: 500;">${item.solutionSnap}</p>
+            </div>
+          </div>
+        `;
+
+        return `
+          <article data-category="${item.category}" class="work-card reveal-on-scroll ${spanClass}">
+            <div>
+              <div class="card-meta-top">
+                <span class="card-badge">${item.deliverableTag}</span>
+                <span class="card-readtime">${item.readTime}</span>
+              </div>
+
+              <h3 class="card-title">${item.title}</h3>
+              <p class="card-skills">${item.skillsLine}</p>
+
+              ${middleContent}
+            </div>
+
+            <div class="card-footer">
+              <span class="card-note">${item.footerNote}</span>
+              <button type="button" onclick="openReadingModal('${item.id}')" class="read-btn">
+                <span>Read Case Study</span>
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    renderPortfolioCards();
+
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const btn = document.getElementById('mobileMenuBtn');
+      const openIcon = document.getElementById('menuIconOpen');
+      const closeIcon = document.getElementById('menuIconClose');
+      const isOpen = drawer.classList.contains('open');
+
+      if (!isOpen) {
+        drawer.classList.add('open');
+        openIcon.style.display = 'none';
+        closeIcon.style.display = 'block';
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        closeMobileMenu();
+      }
+    }
+
+    function closeMobileMenu() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const btn = document.getElementById('mobileMenuBtn');
+      const openIcon = document.getElementById('menuIconOpen');
+      const closeIcon = document.getElementById('menuIconClose');
+
+      drawer.classList.remove('open');
+      openIcon.style.display = 'block';
+      closeIcon.style.display = 'none';
+      btn.setAttribute('aria-expanded', 'false');
+    }
+
+    function copyEmailAddress(btnId, textSpanId) {
+      const email = 'zainabsansa03@gmail.com';
+      const textEl = document.getElementById(textSpanId);
+      const originalText = textEl.textContent;
+
+      const tempInput = document.createElement('textarea');
+      tempInput.value = email;
+      tempInput.setAttribute('readonly', '');
+      tempInput.style.position = 'absolute';
+      tempInput.style.left = '-9999px';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      tempInput.setSelectionRange(0, 99999);
+
+      try {
+        document.execCommand('copy');
+      } catch (err) {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(email);
+        }
+      }
+      document.body.removeChild(tempInput);
+
+      textEl.textContent = 'Copied!';
+      setTimeout(() => {
+        textEl.textContent = originalText;
+      }, 2200);
+    }
+
+    const filterButtons = document.querySelectorAll('.filter-tab');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const selectedCategory = btn.getAttribute('data-filter');
+        const writingCards = document.querySelectorAll('.work-card');
+
+        filterButtons.forEach(tab => tab.classList.remove('active'));
+        btn.classList.add('active');
+
+        writingCards.forEach(card => {
+          const cardCat = card.getAttribute('data-category');
+          if (selectedCategory === 'All Work' || cardCat === selectedCategory) {
+            card.classList.remove('hidden-card');
+            card.classList.add('is-visible');
+          } else {
+            card.classList.add('hidden-card');
+          }
+        });
+      });
+    });
+
+    function toggleAuditCopy(mode) {
+      if (mode === currentAuditMode) return;
+      currentAuditMode = mode;
+
+      const auditPiece = PORTFOLIO_PROJECTS.find(p => p.id === 'uncover-audit');
+      if (!auditPiece) return;
+
+      const btnBefore = document.getElementById('btnBefore');
+      const btnAfter = document.getElementById('btnAfter');
+      const badge = document.getElementById('auditStateBadge');
+      const quote = document.getElementById('auditQuoteText');
+      const diagnosis = document.getElementById('auditDiagnosisText');
+      const displayBox = document.getElementById('auditCopyDisplay');
+
+      displayBox.style.opacity = '0.35';
+
+      setTimeout(() => {
+        if (mode === 'before') {
+          btnBefore.classList.add('active-before');
+          btnAfter.classList.remove('active-after');
+          badge.textContent = auditPiece.auditBefore.label;
+          badge.classList.add('before-style');
+          quote.textContent = auditPiece.auditBefore.quote;
+          diagnosis.textContent = auditPiece.auditBefore.diagnosis;
+        } else {
+          btnAfter.classList.add('active-after');
+          btnBefore.classList.remove('active-before');
+          badge.textContent = auditPiece.auditAfter.label;
+          badge.classList.remove('before-style');
+          quote.textContent = auditPiece.auditAfter.quote;
+          diagnosis.textContent = auditPiece.auditAfter.diagnosis;
+        }
+        displayBox.style.opacity = '1';
+      }, 120);
+    }
+
+    const modal = document.getElementById('readingModal');
+    const modalCategory = document.getElementById('modalCategory');
+    const modalReadTime = document.getElementById('modalReadTime');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalSubtitle = document.getElementById('modalSubtitle');
+    const modalBody = document.getElementById('modalBody');
+    const modalScrollProgress = document.getElementById('modalScrollProgress');
+
+    function openReadingModal(pieceId) {
+      const article = PORTFOLIO_PROJECTS.find(p => p.id === pieceId);
+      if (!article) return;
+
+      modalCategory.textContent = article.deliverableTag || article.category;
+      modalReadTime.textContent = article.readTime || '3 min read';
+      modalTitle.textContent = article.title;
+      modalSubtitle.textContent = article.fullSubtitle;
+      modalBody.innerHTML = article.fullBody;
+      modalBody.scrollTop = 0;
+      if (modalScrollProgress) modalScrollProgress.style.width = '0%';
+
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeReadingModal() {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    modalBody.addEventListener('scroll', () => {
+      const maxScroll = modalBody.scrollHeight - modalBody.clientHeight;
+      const pct = maxScroll > 0 ? (modalBody.scrollTop / maxScroll) * 100 : 0;
+      if (modalScrollProgress) modalScrollProgress.style.width = pct + '%';
+    }, { passive: true });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeReadingModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) {
+        closeReadingModal();
+      }
+    });
+
+    const progressBar = document.getElementById('readingProgressBar');
+    const mainHeader = document.getElementById('mainHeader');
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      if (progressBar) progressBar.style.width = scrollPercent + '%';
+      if (mainHeader) {
+        if (scrollTop > 20) mainHeader.classList.add('scrolled');
+        else mainHeader.classList.remove('scrolled');
+      }
+    }, { passive: true });
+
+    const revealElements = document.querySelectorAll('.reveal-on-scroll');
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+      revealElements.forEach(el => revealObserver.observe(el));
+    } else {
+      revealElements.forEach(el => el.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>
