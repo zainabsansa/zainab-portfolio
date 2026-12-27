@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zainab Sansa | Content Marketing Strategist &amp; Brand Storyteller</title>
+
+  <!-- Editorial Typography: Playfair Display (Serif) + Plus Jakarta Sans (Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blush: '#F7DED7',
+            blushdeep: '#EED0C8',
+            offwhite: '#FFFDFC',
+            borderblush: '#EBC4C5',
+            burgundy: '#58092B',
+            dustyrose: '#B16D80',
+            dustyrosedark: '#9A586B'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          },
+          boxShadow: {
+            editorial: '0 10px 30px -12px rgba(88, 9, 43, 0.08)',
+            'editorial-hover': '0 18px 40px -14px rgba(88, 9, 43, 0.14)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F7DED7;
+      color: #58092B;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle editorial paper grain overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.025;
+      background-image: radial-gradient(#58092B 0.75px, transparent 0.75px);
+      background-size: 18px 18px;
+    }
+
+    /* Custom scrollbar for reading modal */
+    .modal-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .modal-scroll::-webkit-scrollbar-track {
+      background: #F7DED7;
+      border-radius: 9999px;
+    }
+    .modal-scroll::-webkit-scrollbar-thumb {
+      background: #B16D80;
+      border-radius: 9999px;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-card {
+      animation: fadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes heroReveal {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .hero-stagger-1 { opacity: 0; animation: heroReveal 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.04s forwards; }
+    .hero-stagger-2 { opacity: 0; animation: heroReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.14s forwards; }
+    .hero-stagger-3 { opacity: 0; animation: heroReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.24s forwards; }
+    .hero-stagger-4 { opacity: 0; animation: heroReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.34s forwards; }
+
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .btn-magnetic {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .btn-magnetic:hover {
+      transform: translateY(-2px);
+    }
+    .btn-magnetic:active {
+      transform: translateY(0px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-stagger-1, .hero-stagger-2, .hero-stagger-3, .hero-stagger-4, .reveal-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-blush text-burgundy selection:bg-dustyrose selection:text-white overflow-x-hidden">
+
+  <!-- Editorial Reading Progress Bar -->
+  <div class="fixed top-0 left-0 right-0 h-1 z-50 bg-transparent pointer-events-none">
+    <div id="readingProgressBar" class="h-full bg-dustyrose transition-all duration-100 ease-out" style="width: 0%;"></div>
+  </div>
+
+  <!-- Top Navigation Bar (Clean Copyfolio-Inspired Header) -->
+  <header class="sticky top-0 z-40 bg-blush/95 backdrop-blur-md border-b border-borderblush transition-shadow duration-300" id="mainHeader">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between gap-4">
+      <a href="#" class="font-serif font-bold text-lg sm:text-xl tracking-tight text-burgundy hover:text-dustyrose transition-colors">
+        Zainab Sansa
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-xs sm:text-sm font-semibold text-burgundy/85" aria-label="Primary Navigation">
+        <a href="#featured-work" class="hover:text-dustyrose transition-colors">Portfolio &amp; Strategy</a>
+        <a href="#pillars" class="hover:text-dustyrose transition-colors">Capabilities</a>
+        <a href="#experience" class="hover:text-dustyrose transition-colors">Resume &amp; Track Record</a>
+        <a href="#contact-footer" class="hover:text-dustyrose transition-colors">Contact</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-2.5">
+        <a href="https://www.linkedin.com/in/zainab-sansa/" target="_blank" rel="noopener noreferrer" class="btn-magnetic hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold border border-borderblush bg-offwhite text-burgundy hover:border-dustyrose">
+          <span>LinkedIn</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+        </a>
+        <button id="mobileMenuBtn" type="button" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center p-2 rounded-full border border-borderblush bg-offwhite text-burgundy hover:border-dustyrose transition-colors cursor-pointer">
+          <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Mobile Menu -->
+    <div id="mobileNavDrawer" class="hidden md:hidden border-t border-borderblush bg-offwhite/95 px-5 py-4 space-y-2">
+      <a href="#featured-work" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-burgundy hover:bg-blush/60 transition-colors">Portfolio &amp; Strategy</a>
+      <a href="#pillars" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-burgundy hover:bg-blush/60 transition-colors">Capabilities</a>
+      <a href="#experience" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-burgundy hover:bg-blush/60 transition-colors">Resume &amp; Track Record</a>
+      <a href="#contact-footer" onclick="closeMobileMenu()" class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-dustyrose hover:bg-blush/60 transition-colors">Contact</a>
+    </div>
+  </header>
+
+  <!-- Copyfolio-Inspired Editorial Hero Section -->
+  <section class="border-b border-borderblush">
+    <!-- Top Positioning Banner (Bruna Zolet Inspired) -->
+    <div class="bg-blushdeep/55 border-b border-borderblush/80 py-10 sm:py-14 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto">
+        <p class="hero-stagger-1 text-xs uppercase tracking-[0.18em] font-bold text-dustyrose mb-3">
+          Lagos, Nigeria &bull; Open to Remote &amp; Hybrid Roles
+        </p>
+        <h1 class="hero-stagger-2 font-serif text-3xl sm:text-5xl font-bold text-burgundy leading-[1.16] tracking-tight max-w-4xl">
+          Marketing and Communications | Brand Strategist | Content Marketing
+        </h1>
+      </div>
+    </div>
+
+    <!-- Two-Column Bio + Editorial Profile Card (Copyfolio Style, Text-First) -->
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-center">
+        
+        <!-- Left Column: Narrative Bio & CTAs -->
+        <div class="md:col-span-7 hero-stagger-3 space-y-5">
+          <p class="text-base sm:text-lg text-burgundy font-medium leading-relaxed">
+            I’m a Content Marketing Strategist and Brand Storyteller passionate about turning complex products into clear, human narratives that earn trust and drive measurable growth.
+          </p>
+          <p class="text-sm sm:text-base text-burgundy/85 leading-relaxed">
+            With over two years of hands-on experience across technology, public health, skincare, and startup ecosystems, paired with an analytical <strong class="font-semibold text-burgundy">B.Sc. Chemistry</strong> background, I bridge deep market research, content calendars, and conversion copywriting to make brand messaging unforgettable.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-3">
+            <a href="#featured-work" class="btn-magnetic inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-dustyrose text-white font-semibold text-xs sm:text-sm hover:bg-dustyrosedark shadow-editorial">
+              <span>Explore Strategy &amp; Work</span>
+        <!-- Right Column: Editorial Portrait & Strategy Dossier Card -->
+        <div class="md:col-span-5 hero-stagger-4">
+          <div class="rounded-2xl bg-offwhite border border-borderblush p-6 sm:p-7 shadow-editorial">
+            
+            <!-- Editorial Headshot Portrait (Place 'headshot.jpg' in the same folder when deploying) -->
+            <div class="flex flex-col items-center text-center pb-5 border-b border-borderblush">
+              <div class="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-tr from-burgundy via-dustyrose to-borderblush shadow-md mb-3.5">
+                <img
+                  src="headshot.jpg"
+                  alt="Zainab Sansa — Content Marketing Strategist and Brand Storyteller"
+                  class="w-full h-full object-cover object-top rounded-full bg-blush"
+                  onerror="this.style.display='none'; document.getElementById('headshotFallback').classList.remove('hidden'); document.getElementById('headshotFallback').classList.add('flex');"
+                />
+                <div id="headshotFallback" class="hidden w-full h-full rounded-full bg-burgundy text-offwhite font-serif font-bold text-2xl items-center justify-center">
+                  ZS
+                </div>
+                <span class="absolute bottom-1 right-1 w-4 h-4 rounded-full bg-emerald-600 border-2 border-offwhite" title="Available for opportunities"></span>
+              </div>
+
+              <p class="font-serif font-bold text-lg text-burgundy leading-tight">Zainab Sansa</p>
+              <p class="text-xs text-dustyrose font-semibold mt-0.5">Strategist &amp; Brand Storyteller</p>
+              <span class="mt-2.5 inline-block px-3 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-blush text-burgundy border border-borderblush">
+                Available for Roles &amp; Projects
+              </span>
+            </div>
+
+            <div class="mt-4 space-y-3 text-xs sm:text-sm">
+              <div class="flex items-start justify-between gap-2">
+                <span class="text-burgundy/70 font-medium">Core Focus</span>
+                <span class="text-burgundy font-semibold text-right">Content Strategy, Audits &amp; Brand Narratives</span>
+              </div>
+              <div class="flex items-start justify-between gap-2">
+                <span class="text-burgundy/70 font-medium">Industries</span>
+                <span class="text-burgundy font-semibold text-right">B2B SaaS, Health, Skincare &amp; Consumer</span>
+              </div>
+              <div class="flex items-start justify-between gap-2">
+                <span class="text-burgundy/70 font-medium">Academic Edge</span>
+                <span class="text-burgundy font-semibold text-right">B.Sc. Chemistry (Research Rigor)</span>
+              </div>
+              <div class="flex items-start justify-between gap-2">
+                <span class="text-burgundy/70 font-medium">Community Reach</span>
+                <span class="text-burgundy font-semibold text-right">2,000+ Tech Builders (DevFest)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Column Strategy Pillars Section (Bruna Zolet Inspired: "Content, Social & Strategy") -->
+  <section id="pillars" class="py-14 sm:py-20 px-5 sm:px-8 border-b border-borderblush bg-offwhite/50">
+    <div class="max-w-5xl mx-auto">
+      <div class="reveal-on-scroll text-center max-w-2xl mx-auto mb-10">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-burgundy">content, social and strategy</h2>
+        <p class="text-xs sm:text-sm text-burgundy/75 mt-2">How I connect market research, editorial systems, and persuasive copy to move business metrics.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Pillar 1 -->
+        <div class="reveal-on-scroll rounded-2xl bg-offwhite border border-borderblush p-6 shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-300">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-xs font-bold uppercase tracking-widest text-dustyrose">01 &bull; Strategy</span>
+            <span class="w-8 h-8 rounded-lg bg-blush border border-borderblush flex items-center justify-center text-burgundy font-serif font-bold text-xs">S</span>
+          </div>
+          <h3 class="font-serif text-lg font-bold text-burgundy">Brand &amp; Positioning</h3>
+          <p class="mt-2.5 text-xs sm:text-sm text-burgundy/80 leading-relaxed">
+            I combine audience research, competitor teardowns, and messaging audits to uncover why customers hesitate and sharpen how your brand stands out.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="reveal-on-scroll rounded-2xl bg-offwhite border border-borderblush p-6 shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-300" style="transition-delay: 80ms;">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-xs font-bold uppercase tracking-widest text-dustyrose">02 &bull; Systems</span>
+            <span class="w-8 h-8 rounded-lg bg-blush border border-borderblush flex items-center justify-center text-burgundy font-serif font-bold text-xs">C</span>
+          </div>
+          <h3 class="font-serif text-lg font-bold text-burgundy">Editorial &amp; Content Calendars</h3>
+          <p class="mt-2.5 text-xs sm:text-sm text-burgundy/80 leading-relaxed">
+            I build repeatable 30-to-90-day content architectures, recurring short-form video series, and structured creative briefs that align writers and designers.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="reveal-on-scroll rounded-2xl bg-offwhite border border-borderblush p-6 shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-300" style="transition-delay: 160ms;">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-xs font-bold uppercase tracking-widest text-dustyrose">03 &bull; Execution</span>
+            <span class="w-8 h-8 rounded-lg bg-blush border border-borderblush flex items-center justify-center text-burgundy font-serif font-bold text-xs">W</span>
+          </div>
+          <h3 class="font-serif text-lg font-bold text-burgundy">Content that Connects</h3>
+          <p class="mt-2.5 text-xs sm:text-sm text-burgundy/80 leading-relaxed">
+            I break down complex B2B SaaS, health, and consumer value propositions into high-converting landing pages, LinkedIn thought leadership, and campaign scripts.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Work & Strategy Notes Section (2-Column Copyfolio Grid + Case Study Methodology) -->
+  <section id="featured-work" class="py-16 sm:py-24 px-5 sm:px-8">
+    <div class="max-w-5xl mx-auto">
+      
+      <!-- Section Header + Filter Tabs -->
+      <div class="reveal-on-scroll text-center max-w-2xl mx-auto mb-8">
+        <span class="text-xs uppercase tracking-[0.16em] font-bold text-dustyrose">Case Studies, Strategy Notes &amp; Copy</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-burgundy mt-2">featured work</h2>
+        <p class="text-xs sm:text-sm text-burgundy/80 mt-2.5 leading-relaxed">
+          Each project documents the business problem, research methodology, strategic solution, and final execution. Filter by discipline or open any case study in full.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div id="filterTabs" class="reveal-on-scroll flex flex-wrap items-center justify-center gap-2 mb-10" role="tablist" aria-label="Filter portfolio work by category">
+        <button type="button" data-filter="All Work" class="filter-tab active px-4 py-2 rounded-full text-xs font-semibold bg-dustyrose text-white transition-all shadow-sm cursor-pointer">
+          All Work
+        </button>
+        <button type="button" data-filter="Strategy Notes" class="filter-tab px-4 py-2 rounded-full text-xs font-semibold bg-offwhite text-burgundy border border-borderblush hover:border-dustyrose transition-all cursor-pointer">
+          Strategy Notes &amp; Calendars
+        </button>
+        <button type="button" data-filter="Website Audits" class="filter-tab px-4 py-2 rounded-full text-xs font-semibold bg-offwhite text-burgundy border border-borderblush hover:border-dustyrose transition-all cursor-pointer">
+          Website Audits
+        </button>
+        <button type="button" data-filter="B2B Storytelling" class="filter-tab px-4 py-2 rounded-full text-xs font-semibold bg-offwhite text-burgundy border border-borderblush hover:border-dustyrose transition-all cursor-pointer">
+          B2B Storytelling
+        </button>
+        <button type="button" data-filter="Brand Breakdowns" class="filter-tab px-4 py-2 rounded-full text-xs font-semibold bg-offwhite text-burgundy border border-borderblush hover:border-dustyrose transition-all cursor-pointer">
+          Brand Breakdowns
+        </button>
+      </div>
+
+      <!-- 2-Column Copyfolio-Style Project & Case Study Grid -->
+      <div id="writingGrid" class="grid grid-cols-1 md:grid-cols-2 gap-7"></div>
+
+    </div>
+  </section>
+
+  <!-- Experience & Track Record Section -->
+  <section id="experience" class="py-16 sm:py-24 px-5 sm:px-8 border-t border-borderblush bg-offwhite/55">
+    <div class="max-w-5xl mx-auto">
+      <div class="reveal-on-scroll mb-10">
+        <span class="text-xs uppercase tracking-[0.16em] font-bold text-dustyrose">Background &amp; Track Record</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-burgundy mt-2">Where I’ve Built &amp; Shipped</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div class="reveal-on-scroll p-6 rounded-2xl bg-offwhite border border-borderblush hover:border-dustyrose/70 transition-colors duration-300">
+          <span class="text-xs font-bold uppercase tracking-wider text-dustyrose">2025 – 2026 &bull; Tech Ecosystem</span>
+          <h3 class="font-serif text-lg font-bold text-burgundy mt-1">GDG Ilorin DevFest: Marketing Team</h3>
+          <p class="text-sm text-burgundy/80 mt-2 leading-relaxed">
+            Shaped speaker spotlights, promotional copy, and real-time multi-channel storytelling across LinkedIn, Instagram, and X, engaging 2,000+ developers, designers, and founders.
+          </p>
+        </div>
+
+        <div class="reveal-on-scroll p-6 rounded-2xl bg-offwhite border border-borderblush hover:border-dustyrose/70 transition-colors duration-300" style="transition-delay: 60ms;">
+          <span class="text-xs font-bold uppercase tracking-wider text-dustyrose">2024 – 2025 &bull; Public Health</span>
+          <h3 class="font-serif text-lg font-bold text-burgundy mt-1">Cytobiz Medicals: Content &amp; Social Manager</h3>
+          <p class="text-sm text-burgundy/80 mt-2 leading-relaxed">
+            Translated complex public and environmental health topics into clear educational series across main corporate and specialized sub-pages while maintaining credible brand voices.
+          </p>
+        </div>
+
+        <div class="reveal-on-scroll p-6 rounded-2xl bg-offwhite border border-borderblush hover:border-dustyrose/70 transition-colors duration-300" style="transition-delay: 120ms;">
+          <span class="text-xs font-bold uppercase tracking-wider text-dustyrose">2024 – 2025 &bull; Leadership</span>
+          <h3 class="font-serif text-lg font-bold text-burgundy mt-1">Hult Prize UNILORIN: Content Team Lead</h3>
+          <p class="text-sm text-burgundy/80 mt-2 leading-relaxed">
+            Directed multi-platform campaign themes that drove program visibility and registrations, leading a student content team through creative briefs and launch deadlines.
+          </p>
+        </div>
+
+        <div class="reveal-on-scroll p-6 rounded-2xl bg-offwhite border border-borderblush hover:border-dustyrose/70 transition-colors duration-300" style="transition-delay: 180ms;">
+          <span class="text-xs font-bold uppercase tracking-wider text-dustyrose">2024 &bull; Startups &amp; Media</span>
+          <h3 class="font-serif text-lg font-bold text-burgundy mt-1">Akédé &amp; Lorenzo TV: Content Strategist</h3>
+          <p class="text-sm text-burgundy/80 mt-2 leading-relaxed">
+            Crafted audience-focused startup ecosystem narratives, scroll-stopping hooks, and reliable multi-platform publishing calendars across four major social channels.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Contact CTA -->
+  <footer id="contact-footer" class="py-16 sm:py-24 px-5 sm:px-8 border-t border-borderblush bg-offwhite">
+    <div class="reveal-on-scroll max-w-4xl mx-auto text-center">
+      <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-[0.15em] bg-blush text-burgundy border border-borderblush">
+        Let’s Collaborate
+      </span>
+
+      <h2 class="font-serif text-3xl sm:text-5xl font-bold text-burgundy mt-5 leading-tight">
+        Looking for a <span class="italic text-dustyrose">content marketing strategist</span> and brand storyteller who turns complex ideas into clear growth?
+      </h2>
+
+      <p class="mt-4 text-sm sm:text-base text-burgundy/80 max-w-2xl mx-auto leading-relaxed">
+        Available for full-time, contract, and brand storytelling roles. Whether your team needs sharper product positioning, multi-channel campaign direction, or high-converting content execution, reach out directly via LinkedIn or copy my email below.
+      </p>
+
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+        <a href="https://www.linkedin.com/in/zainab-sansa/" target="_blank" rel="noopener noreferrer" class="btn-magnetic inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-dustyrose text-white font-semibold text-sm hover:bg-dustyrosedark shadow-editorial hover:shadow-editorial-hover">
+          <span>Connect on LinkedIn</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+        </a>
+
+        <button id="copyEmailFooterBtn" type="button" onclick="copyEmailAddress('copyEmailFooterBtn', 'copyEmailFooterText')" class="btn-magnetic inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-blush/70 text-burgundy border border-borderblush font-semibold text-sm hover:border-dustyrose cursor-pointer">
+          <svg class="w-4 h-4 text-dustyrose" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span id="copyEmailFooterText">Copy Email: zainabsansa03@gmail.com</span>
+        </button>
+      </div>
+
+      <div class="mt-12 pt-8 border-t border-borderblush/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-burgundy/70">
+        <p>&copy; 2026 Zainab Sansa. Content Marketing Strategist &amp; Brand Storyteller.</p>
+        <div class="flex items-center gap-5">
+          <a href="https://www.linkedin.com/in/zainab-sansa/" target="_blank" rel="noopener noreferrer" class="hover:text-dustyrose font-medium transition-colors">linkedin.com/in/zainab-sansa/</a>
+          <span>&bull;</span>
+          <span>Lagos, Nigeria</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Piece Scrollable Case Study & Strategy Modal -->
+  <div id="readingModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-burgundy/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="relative w-full max-w-3xl max-h-[88vh] bg-offwhite border border-borderblush rounded-2xl shadow-2xl flex flex-col overflow-hidden animate-card">
+      
+      <!-- Modal Top Progress Line -->
+      <div class="h-1 w-full bg-blush/60 shrink-0">
+        <div id="modalScrollProgress" class="h-full bg-dustyrose transition-all duration-100 ease-out" style="width: 0%;"></div>
+      </div>
+
+      <!-- Modal Top Header -->
+      <div class="px-6 sm:px-9 py-5 border-b border-borderblush bg-blush/40 flex items-start justify-between gap-4 shrink-0">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 text-xs font-semibold text-dustyrose">
+            <span id="modalCategory" class="uppercase tracking-[0.14em]">Category</span>
+            <span class="text-burgundy/40">&bull;</span>
+            <span id="modalReadTime" class="text-burgundy/75">3 min read</span>
+          </div>
+          <h3 id="modalTitle" class="font-serif text-xl sm:text-2xl font-bold text-burgundy mt-1.5 leading-snug">Piece Title</h3>
+          <p id="modalSubtitle" class="text-xs sm:text-sm text-burgundy/75 mt-1">Subtitle / Context</p>
+        </div>
+        <button type="button" onclick="closeReadingModal()" aria-label="Close reading view" class="p-2.5 rounded-full bg-offwhite border border-borderblush text-burgundy hover:border-dustyrose hover:text-dustyrose transition-colors shrink-0 cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Scrollable Case Study Body -->
+      <div id="modalBody" class="px-6 sm:px-10 py-8 overflow-y-auto modal-scroll text-burgundy/90 text-[15px] sm:text-base leading-[1.8] space-y-5">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-6 sm:px-9 py-4 border-t border-borderblush bg-blush/30 flex flex-wrap items-center justify-between gap-3 shrink-0">
+        <span class="text-xs text-burgundy/75 font-medium">Strategy &amp; Execution by Zainab Sansa</span>
+        <div class="flex items-center gap-2.5">
+          <button type="button" onclick="closeReadingModal()" class="px-4 py-2 rounded-full border border-borderblush bg-offwhite text-burgundy text-xs font-semibold hover:border-dustyrose transition-colors cursor-pointer">
+            Back to Portfolio
+          </button>
+          <a href="#contact-footer" onclick="closeReadingModal()" class="px-4 py-2 rounded-full bg-dustyrose text-white text-xs font-semibold hover:bg-dustyrosedark transition-colors">
+            Discuss Similar Strategy
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Portfolio Engine -->
+  <script>
+    // =========================================================================
+    // EASY-TO-UPDATE STRATEGY & WRITING REGISTRY
+    // To add a new strategy note, content calendar, brand teardown, or copy sample:
+    // Copy any object below, paste it inside PORTFOLIO_PROJECTS, and customize!
+    // =========================================================================
+    const PORTFOLIO_PROJECTS = [
+      {
+        id: 'paint-brand-strategy',
+        category: 'Strategy Notes',
+        deliverableTag: 'Strategy Note & Content Calendar',
+        skillsLine: 'Social Media Strategy • Audience Research • Campaign Direction • Content Calendar',
+        readTime: '4 min read',
+        featuredFullWidth: false,
+        title: 'Turning a Commodity Paint Manufacturer into a High-Trust Brand',
+        problemSnap: 'High-quality paint treated as "just another brand" with low engagement among contractors, artisans, and homeowners.',
+        solutionSnap: '3-pillar content engine combining live durability torture tests, artisan UGC spotlights, and shade-accuracy cheat sheets.',
+        footerNote: 'Includes 3-Pillar Strategy + Weekly Calendar',
+        hasAuditToggle: false,
+        fullSubtitle: 'Strategy Case Study • Audience Segmentation, Content Pillars & Weekly Rollout Calendar',
+        fullBody: `
+          <div class="p-4 rounded-xl bg-blush/50 border border-borderblush space-y-1.5">
+            <p class="text-xs uppercase tracking-wider font-bold text-dustyrose">1. The Problem &amp; Market Diagnosis</p>
+            <p class="text-sm text-burgundy">A Nigerian paint manufacturer produced superior, weather-shielding paint, yet their social media read like a static product catalog. Engagement was flat because Nigerian homeowners and contractors are deeply skeptical of generic "high quality" claims after being burned by watered-down products that peel or chalk during rainy season.</p>
+          </div>
+
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">2. Research &amp; Audience Insight</h4>
+          <p>Instead of speaking only to end buyers, I segmented the decision-making chain into three distinct groups: <strong>homeowners</strong> (who fear costly repainting), <strong>contractors</strong> (who want reliable coverage), and <strong>painters/artisans</strong> (the overlooked gatekeepers standing in paint shops recommending which bucket to buy).</p>
+
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">3. The 3-Pillar Content Strategy</h4>
+          <ul class="list-disc pl-5 space-y-2.5 text-sm sm:text-base">
+            <li><strong>Pillar 1 — “The Damp Wall &amp; Rainy Season Torture Test” (Proof Over Claims):</strong> Unscripted 30–45s Reels filmed on real POP/cement sites scrubbing red palm oil and soot off matte walls and blasting painted blocks with high-pressure water.</li>
+            <li><strong>Pillar 2 — “No Filter, Just Finish” (Artisan UGC &amp; Gatekeeper Loyalty):</strong> Bi-weekly painter spotlight challenge rewarding raw, daylight before-and-after wall transformations with free buckets, work gear, and tag visibility to win new clients.</li>
+            <li><strong>Pillar 3 — “What My Painter Mixed vs. What I Ordered” (Save-Worthy Color Authority):</strong> Relatable renovation skits paired with 4-slide undertone cheat sheets (how Lagos afternoon sun vs. indoor warm bulbs shifts paint shades).</li>
+          </ul>
+
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">4. Sample Weekly Editorial Rhythm</h4>
+          <div class="overflow-x-auto rounded-xl border border-borderblush">
+            <table class="w-full text-left text-xs sm:text-sm">
+              <thead class="bg-blush/70 text-burgundy font-bold">
+                <tr>
+                  <th class="p-3 border-b border-borderblush">Day</th>
+                  <th class="p-3 border-b border-borderblush">Content Pillar</th>
+                  <th class="p-3 border-b border-borderblush">Format &amp; Goal</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-borderblush/70 bg-offwhite">
+                <tr>
+                  <td class="p-3 font-semibold">Monday</td>
+                  <td class="p-3">Color &amp; Undertone Authority</td>
+                  <td class="p-3">4-Slide Saveable Cheat Sheet Carousel (Homeowners)</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-semibold">Wednesday</td>
+                  <td class="p-3">Rainy Season Torture Test</td>
+                  <td class="p-3">35s Split-Screen Reel/TikTok (Proof &amp; WhatsApp Shares)</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-semibold">Friday</td>
+                  <td class="p-3">Artisan of the Week Spotlight</td>
+                  <td class="p-3">UGC Transformation Reel + Phone Contact Tag (Artisan Loyalty)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `
+      },
+      {
+        id: 'wdrbe-proposal',
+        category: 'Strategy Notes',
+        deliverableTag: '90-Day Editorial & SEO/GEO Plan',
+        skillsLine: 'Content Architecture • SEO & GEO Strategy • Funnel Mapping • KPI Framework',
+        readTime: '4 min read',
+        featuredFullWidth: false,
+        title: 'Wdrbe: 30-60-90 Day Editorial Growth & Search Discovery Strategy',
+        problemSnap: 'How to drive organic discovery and app adoption for a digital wardrobe & resale platform before users ever download the app.',
+        solutionSnap: 'Full-funnel "Wardrobe Intelligence" editorial system spanning SEO/GEO guides, short-form demos, and lifecycle email.',
+        footerNote: 'Includes 30-60-90 Roadmap & Channel Matrix',
+        hasAuditToggle: false,
+        fullSubtitle: 'Wdrbe • Content Marketing Strategy, Search Discovery (SEO/GEO) & Phased Rollout',
+        fullBody: `
+          <div class="p-4 rounded-xl bg-blush/50 border border-borderblush space-y-1.5">
+            <p class="text-xs uppercase tracking-wider font-bold text-dustyrose">1. Strategic Thesis: Utility Before Download</p>
+            <p class="text-sm text-burgundy">Wdrbe sits at the intersection of wardrobe organization, AI-assisted styling, and resale. Instead of leading with loud feature announcements, the central editorial idea is practical: <strong>help people get more wear, clarity, and value from clothes they already own.</strong></p>
+          </div>
+
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">2. Multi-Channel Editorial Architecture</h4>
+          <ul class="list-disc pl-5 space-y-2 text-sm sm:text-base">
+            <li><strong>Website &amp; Search (SEO + GEO):</strong> Structured, direct answers to high-intent wardrobe organization, capsule styling, and cost-per-wear questions built to rank in search and AI answer engines.</li>
+            <li><strong>Short-Form Social (Instagram &amp; TikTok):</strong> Outcome-first visual comparisons showing outfit-planning friction before and after digital cataloging.</li>
+            <li><strong>Email &amp; Lifecycle Retention:</strong> Weekly wardrobe prompts that guide subscribers from passive readers to active cataloging and resale listings.</li>
+          </ul>
+
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">3. Phased 30-60-90 Day Implementation Plan</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+            <div class="p-3.5 rounded-xl bg-blush/35 border border-borderblush">
+              <p class="font-bold text-dustyrose uppercase tracking-wider text-[11px]">Days 1–30: Foundation</p>
+              <p class="mt-1.5">Audit existing content, lock 4 core editorial pillars, establish voice checks, and ship first search cluster.</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-blush/35 border border-borderblush">
+              <p class="font-bold text-dustyrose uppercase tracking-wider text-[11px]">Days 31–60: Distribution</p>
+              <p class="mt-1.5">Launch recurring short-form video series, repurpose guides into social carousels, and A/B test feature vs. outcome hooks.</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-blush/35 border border-borderblush">
+              <p class="font-bold text-dustyrose uppercase tracking-wider text-[11px]">Days 61–90: Optimization</p>
+              <p class="mt-1.5">Review baseline conversion signals (product visits, signups, activation) and double down on top-converting entry points.</p>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 'uncover-audit',
+        category: 'Website Audits',
+        deliverableTag: 'Website Conversion Audit',
+        skillsLine: 'Conversion Copywriting • UX Messaging Audit • Buyer Psychology • Rewrite',
+        readTime: '3 min read',
+        featuredFullWidth: true,
+        title: 'Uncover Skincare: Landing Page Messaging Audit & Outcome-Led Rewrite',
+        problemSnap: 'Clinical ingredient jargon ("humectants", "broad-spectrum UV filters") failed to answer how the product performs in real daily heat.',
+        solutionSnap: 'Rewrote hero product copy around Lagos humidity, zero white cast, and dark spot protection to remove purchase hesitation.',
+        footerNote: 'Interactive Before/After Toggle Below',
+        hasAuditToggle: true,
+        auditBefore: {
+          label: 'Original Ingredient-Heavy Copy (Before)',
+          quote: '“Formulated with lightweight humectants and broad-spectrum UV filters to support skin barrier health without residue.”',
+          diagnosis: 'Diagnostic Note: Focuses on formulation mechanics ("humectants", "UV filters") rather than the buyer’s daily lived experience in hot, humid weather.'
+        },
+        auditAfter: {
+          label: 'Strategic Conversion Rewrite (After)',
+          quote: '“Lightweight daily sun protection built for Lagos heat and humidity. Zero white cast, zero midday grease, and real protection against dark spots so your skin stays calm from morning traffic to evening.”',
+          diagnosis: 'Strategic Impact: Anchors the product in an immediate, relatable setting ("Lagos heat", "morning traffic") and directly removes top buyer objections (white cast, grease, dark spots).'
+        },
+        fullSubtitle: 'Conversion Audit Case Study: Uncover Skincare • Turning Technical Features into Buyer Conviction',
+        fullBody: `
+          <div class="p-4 rounded-xl bg-blush/50 border border-borderblush">
+            <p class="text-xs uppercase tracking-wider font-bold text-dustyrose mb-1">1. The Business Objective</p>
+            <p class="text-sm text-burgundy">Increase product page conversion rates by helping everyday skincare shoppers immediately see how Uncover’s daily sunscreen solves their real-world skin concerns without needing a dermatology dictionary.</p>
+          </div>
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">2. Where Shoppers Were Dropping Off</h4>
+          <ul class="list-disc pl-5 space-y-2 text-sm sm:text-base">
+            <li><strong>Missing Climate Context:</strong> Wearing sunscreen in temperate weather feels completely different from wearing it in Lagos heat and humidity.</li>
+            <li><strong>Unaddressed Melanin-Skin Objections:</strong> Two fears dominate sunscreen purchases: leaving a chalky white cast and feeling greasy by noon.</li>
+            <li><strong>Abstract Payoff:</strong> "Supports skin barrier health" sounds clinical; preventing stubborn dark spots is an urgent, tangible desire.</li>
+          </ul>
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">3. Side-by-Side Copy Transformation</h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-2">
+            <div class="p-4 rounded-xl bg-blush/35 border border-borderblush">
+              <span class="text-xs font-bold uppercase tracking-wider text-burgundy/65">Before (Feature-Led)</span>
+              <p class="mt-2 text-sm italic">“Formulated with lightweight humectants and broad-spectrum UV filters to support skin barrier health without residue.”</p>
+            </div>
+            <div class="p-4 rounded-xl bg-blush/75 border border-dustyrose">
+              <span class="text-xs font-bold uppercase tracking-wider text-dustyrose">After (Outcome-Led)</span>
+              <p class="mt-2 text-sm font-medium">“Lightweight daily sun protection built for Lagos heat and humidity. Zero white cast, zero midday grease, and real protection against dark spots so your skin stays calm from morning traffic to evening.”</p>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 'seamless-b2b',
+        category: 'B2B Storytelling',
+        deliverableTag: 'B2B Product Narrative & LinkedIn',
+        skillsLine: 'B2B SaaS Positioning • Ecosystem Storytelling • Executive Outreach • LinkedIn',
+        readTime: '4 min read',
+        featuredFullWidth: false,
+        title: 'Seamless Technologies: Multi-Product Ecosystem Narrative & B2B Distribution',
+        problemSnap: 'Communicating an expansion from HR software into embedded finance (Breeze) and frontline operations (BWOP) without technical bloat.',
+        solutionSnap: 'Human-centered storytelling connecting manual workflow bottlenecks and mid-month employee financial stress to clear business outcomes.',
+        footerNote: 'Includes LinkedIn Hook + Breeze Product Story',
+        hasAuditToggle: false,
+        fullSubtitle: 'Seamless Technologies • Multi-Product Ecosystem Storytelling & LinkedIn Distribution',
+        fullBody: `
+          <div class="p-4 rounded-xl bg-blush/50 border border-borderblush">
+            <p class="text-xs uppercase tracking-wider font-bold text-dustyrose mb-1">Strategic Context</p>
+            <p class="text-sm text-burgundy">As Seamless evolved into Seamless Technologies, expanding into embedded finance with <strong>Breeze</strong> and frontline operations with <strong>BWOP</strong>, the storytelling opportunity was helping everyday employers and non-desk workers immediately see how these tools fit into daily life.</p>
+          </div>
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">LinkedIn Distribution Sample (Founders &amp; Operations Leads)</h4>
+          <div class="p-5 rounded-xl bg-blush/40 border border-borderblush space-y-3 font-normal">
+            <p>Your team is not slow. They are just spending four hours every Friday copying numbers between three tabs that should have talked to each other on Monday.</p>
+            <p>Most growing businesses do not have a talent problem; they have a manual workflow bottleneck.</p>
+            <p>When routine invoicing, approvals, and status updates run automatically in the background, your best people actually get time to think, sell, and build.</p>
+            <p class="font-semibold text-burgundy">Fix the system, and the speed follows.</p>
+          </div>
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">Product Narrative: Solving Mid-Month Financial Stress with Breeze</h4>
+          <p>Instead of abstract fintech terms like "liquidity infrastructure," framing Breeze around the 18th of the month, when an unexpected medical bill or school fee hits twelve days before payday, shows employers how earned-wage access boosts retention without straining company cash flow.</p>
+        `
+      },
+      {
+        id: 'dang-breakdown',
+        category: 'Brand Breakdowns',
+        deliverableTag: 'Brand Teardown',
+        skillsLine: 'Brand Strategy • Community-Led Growth • Narrative Teardown • Positioning',
+        readTime: '3 min read',
+        featuredFullWidth: false,
+        title: 'Brand Teardown: How DANG! Lifestyle Built Community Trust Before Selling SKUs',
+        problemSnap: 'Why most consumer brands struggle with cold product launches while DANG! Lifestyle turns drops into shared community milestones.',
+        solutionSnap: 'Deconstructed their community-first sequence, founder vulnerability, and unscripted social proof into repeatable growth lessons.',
+        footerNote: 'Full Brand Teardown & Strategic Lessons',
+        hasAuditToggle: false,
+        fullSubtitle: 'Brand Positioning Teardown • Community-First Storytelling vs. Product-First Ads',
+        fullBody: `
+          <p>Most skincare and lifestyle brands start with a product formula and try to force a story around it after packaging arrives. <strong>DANG! Lifestyle</strong> inverted that sequence, and that decision explains why their launches convert without feeling like cold ads.</p>
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">1. Community Resonance Preceded the Product</h4>
+          <p>Born out of the <em>Diary of a Naija Girl (DANG)</em> storytelling community, the brand spent years building honest conversations and emotional trust with Nigerian women before launching a single candle or skincare bottle.</p>
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">2. Real Skin Journeys Over Sterile Studio Polish</h4>
+          <p>Rather than hiding behind clinical ingredient jargon, they anchor messaging in real skin journeys, founder candor, community product testing, and intentional self-care for melanin-rich skin.</p>
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">3. Strategic Takeaway for Brands</h4>
+          <p>When an audience already recognizes their own voice inside your brand’s content, every product release feels like a shared milestone rather than an interruption.</p>
+        `
+      },
+      {
+        id: 'disappearing-act',
+        category: 'Brand Breakdowns',
+        deliverableTag: 'Campaign Concept & Video Series',
+        skillsLine: 'Creative Direction • Short-Form Scripting • Pattern-Interrupt Hooks • Packaging',
+        readTime: '3 min read',
+        featuredFullWidth: false,
+        title: '“The Disappearing Act”: Pattern-Interrupt Consumer Campaign & Reels Series',
+        problemSnap: 'Everyday lip care brands blend into repetitive studio swatches and generic "24-hour hydration" claims audiences scroll past.',
+        solutionSnap: 'Built a low-budget campaign and short-form Reels series ("Where Did It Go This Time?") around losing lip balm before finishing it.',
+        footerNote: 'Includes Reels Hook + Packaging Micro-Copy',
+        hasAuditToggle: false,
+        fullSubtitle: 'Creative Campaign Direction • Short-Form Video Hooks & Packaging Copy',
+        fullBody: `
+          <div class="p-4 rounded-xl bg-blush/50 border border-borderblush">
+            <p class="text-xs uppercase tracking-wider font-bold text-dustyrose mb-1">The Consumer Truth</p>
+            <p class="text-sm text-burgundy">People rarely lose a lip balm because they dislike it; they lose it because it disappears into handbags, trouser pockets, and car seats right before they finish it.</p>
+          </div>
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">Recurring Short-Form Series: “Where Did It Go This Time?”</h4>
+          <div class="p-4 rounded-xl bg-blush/40 border border-borderblush space-y-2">
+            <p class="text-xs font-bold uppercase tracking-wider text-dustyrose">Episode 1 Hook (0:00 – 0:04)</p>
+            <p class="italic">“You have never actually finished a lip balm in your life. It just enters another dimension around week three. Meet the one you will actually guard with your life.”</p>
+          </div>
+          <h4 class="font-serif text-lg font-bold text-burgundy pt-2">Packaging &amp; Social Micro-Copy</h4>
+          <p class="font-medium text-burgundy">“Fits in your smallest bag. Survives Harmattan lips. Just try not to lend it to your friend ‘for two seconds.’”</p>
+        `
+      }
+    ];
+
+    let currentAuditMode = 'after';
+
+    // ==========================================
+    // 1. RENDER 2-COLUMN STRATEGY & WORK CARDS
+    // ==========================================
+    function renderPortfolioCards() {
+      const grid = document.getElementById('writingGrid');
+      if (!grid) return;
+
+      grid.innerHTML = PORTFOLIO_PROJECTS.map((item) => {
+        const spanClass = item.featuredFullWidth ? 'md:col-span-2 p-6 sm:p-8' : 'p-6 sm:p-7';
+
+        const middleContent = item.hasAuditToggle ? `
+          <div class="mt-5 rounded-xl border border-borderblush bg-blush/45 p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-3.5 border-b border-borderblush/80">
+              <span class="text-xs font-bold uppercase tracking-wider text-burgundy">Interactive Copy Comparison</span>
+              <div class="inline-flex items-center p-1 rounded-full bg-offwhite border border-borderblush shadow-sm" role="group" aria-label="Toggle between original and rewritten website copy">
+                <button type="button" id="btnBefore" onclick="toggleAuditCopy('before')" class="px-3.5 py-1 rounded-full text-xs font-semibold text-burgundy/75 hover:text-burgundy transition-all cursor-pointer">
+                  Before (Original)
+                </button>
+                <button type="button" id="btnAfter" onclick="toggleAuditCopy('after')" class="px-3.5 py-1 rounded-full text-xs font-semibold bg-dustyrose text-white shadow-sm transition-all cursor-pointer">
+                  After (My Rewrite)
+                </button>
+              </div>
+            </div>
+
+            <div id="auditCopyDisplay" class="mt-4 transition-all duration-200">
+              <span id="auditStateBadge" class="inline-block px-2.5 py-0.5 rounded-md text-[11px] font-bold uppercase tracking-wider bg-dustyrose text-white mb-2">
+                ${item.auditAfter.label}
+              </span>
+              <blockquote id="auditQuoteText" class="font-serif text-base sm:text-lg text-burgundy leading-relaxed italic">
+                ${item.auditAfter.quote}
+              </blockquote>
+              <p id="auditDiagnosisText" class="mt-2.5 text-xs sm:text-sm text-burgundy/80 leading-relaxed">
+                ${item.auditAfter.diagnosis}
+              </p>
+            </div>
+          </div>
+        ` : `
+          <div class="mt-4 space-y-2.5 p-4 rounded-xl bg-blush/35 border border-borderblush/80 text-xs sm:text-sm">
+            <div>
+              <span class="font-bold uppercase tracking-wider text-[10px] text-dustyrose block">The Problem</span>
+              <p class="text-burgundy/85 leading-relaxed mt-0.5">${item.problemSnap}</p>
+            </div>
+            <div class="pt-2 border-t border-borderblush/60">
+              <span class="font-bold uppercase tracking-wider text-[10px] text-burgundy block">Strategic Solution</span>
+              <p class="text-burgundy/90 font-medium leading-relaxed mt-0.5">${item.solutionSnap}</p>
+            </div>
+          </div>
+        `;
+
+        return `
+          <article data-category="${item.category}" class="writing-card reveal-on-scroll ${spanClass} bg-offwhite border border-borderblush rounded-2xl shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-blush text-burgundy border border-borderblush">
+                  ${item.deliverableTag}
+                </span>
+                <span class="text-xs font-medium text-burgundy/70">${item.readTime}</span>
+              </div>
+
+              <h3 class="font-serif ${item.featuredFullWidth ? 'text-2xl sm:text-3xl' : 'text-xl sm:text-2xl'} font-bold text-burgundy leading-snug">
+                ${item.title}
+              </h3>
+
+              <!-- Copyfolio-Style Role & Deliverable Metadata Line -->
+              <p class="mt-2 text-xs font-semibold text-dustyrose tracking-wide">
+                ${item.skillsLine}
+              </p>
+
+              ${middleContent}
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-borderblush/70 flex flex-wrap items-center justify-between gap-3">
+              <span class="text-xs font-medium text-burgundy/75">${item.footerNote}</span>
+              <button type="button" onclick="openReadingModal('${item.id}')" class="group inline-flex items-center gap-2 px-4 sm:px-5 py-2 rounded-full bg-dustyrose text-white text-xs sm:text-sm font-semibold hover:bg-dustyrosedark transition-all shadow-sm cursor-pointer">
+                <span>Read Case Study</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    renderPortfolioCards();
+
+    // ==========================================
+    // 2. MOBILE NAVIGATION MENU
+    // ==========================================
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const btn = document.getElementById('mobileMenuBtn');
+      const openIcon = document.getElementById('menuIconOpen');
+      const closeIcon = document.getElementById('menuIconClose');
+      const isHidden = drawer.classList.contains('hidden');
+
+      if (isHidden) {
+        drawer.classList.remove('hidden');
+        openIcon.classList.add('hidden');
+        closeIcon.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        closeMobileMenu();
+      }
+    }
+
+    function closeMobileMenu() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const btn = document.getElementById('mobileMenuBtn');
+      const openIcon = document.getElementById('menuIconOpen');
+      const closeIcon = document.getElementById('menuIconClose');
+
+      drawer.classList.add('hidden');
+      openIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+
+    // ==========================================
+    // 3. ONE-CLICK COPY EMAIL WITH "COPIED!" STATE
+    // ==========================================
+    function copyEmailAddress(btnId, textSpanId) {
+      const email = 'zainabsansa03@gmail.com';
+      const textEl = document.getElementById(textSpanId);
+      const originalText = textEl.textContent;
+
+      const tempInput = document.createElement('textarea');
+      tempInput.value = email;
+      tempInput.setAttribute('readonly', '');
+      tempInput.style.position = 'absolute';
+      tempInput.style.left = '-9999px';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      tempInput.setSelectionRange(0, 99999);
+
+      try {
+        document.execCommand('copy');
+      } catch (err) {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(email);
+        }
+      }
+      document.body.removeChild(tempInput);
+
+      textEl.textContent = 'Copied!';
+      setTimeout(() => {
+        textEl.textContent = originalText;
+      }, 2200);
+    }
+
+    // ==========================================
+    // 4. CATEGORY FILTER TABS
+    // ==========================================
+    const filterButtons = document.querySelectorAll('.filter-tab');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const selectedCategory = btn.getAttribute('data-filter');
+        const writingCards = document.querySelectorAll('.writing-card');
+
+        filterButtons.forEach(tab => {
+          tab.classList.remove('bg-dustyrose', 'text-white', 'shadow-sm');
+          tab.classList.add('bg-offwhite', 'text-burgundy', 'border', 'border-borderblush');
+        });
+        btn.classList.remove('bg-offwhite', 'text-burgundy', 'border', 'border-borderblush');
+        btn.classList.add('bg-dustyrose', 'text-white', 'shadow-sm');
+
+        writingCards.forEach(card => {
+          const cardCat = card.getAttribute('data-category');
+          if (selectedCategory === 'All Work' || cardCat === selectedCategory) {
+            card.classList.remove('hidden');
+            card.classList.add('is-visible');
+            card.classList.remove('animate-card');
+            void card.offsetWidth;
+            card.classList.add('animate-card');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // ==========================================
+    // 5. BEFORE VS. AFTER COPY TOGGLE SWITCH
+    // ==========================================
+    function toggleAuditCopy(mode) {
+      if (mode === currentAuditMode) return;
+      currentAuditMode = mode;
+
+      const auditPiece = PORTFOLIO_PROJECTS.find(p => p.id === 'uncover-audit');
+      if (!auditPiece) return;
+
+      const btnBefore = document.getElementById('btnBefore');
+      const btnAfter = document.getElementById('btnAfter');
+      const badge = document.getElementById('auditStateBadge');
+      const quote = document.getElementById('auditQuoteText');
+      const diagnosis = document.getElementById('auditDiagnosisText');
+      const displayBox = document.getElementById('auditCopyDisplay');
+
+      displayBox.style.opacity = '0.35';
+
+      setTimeout(() => {
+        if (mode === 'before') {
+          btnBefore.classList.add('bg-burgundy', 'text-white', 'shadow-sm');
+          btnBefore.classList.remove('text-burgundy/75');
+          btnAfter.classList.remove('bg-dustyrose', 'text-white', 'shadow-sm');
+          btnAfter.classList.add('text-burgundy/75');
+
+          badge.textContent = auditPiece.auditBefore.label;
+          badge.classList.remove('bg-dustyrose', 'text-white');
+          badge.classList.add('bg-burgundy/15', 'text-burgundy');
+          quote.textContent = auditPiece.auditBefore.quote;
+          diagnosis.textContent = auditPiece.auditBefore.diagnosis;
+        } else {
+          btnAfter.classList.add('bg-dustyrose', 'text-white', 'shadow-sm');
+          btnAfter.classList.remove('text-burgundy/75');
+          btnBefore.classList.remove('bg-burgundy', 'text-white', 'shadow-sm');
+          btnBefore.classList.add('text-burgundy/75');
+
+          badge.textContent = auditPiece.auditAfter.label;
+          badge.classList.remove('bg-burgundy/15', 'text-burgundy');
+          badge.classList.add('bg-dustyrose', 'text-white');
+          quote.textContent = auditPiece.auditAfter.quote;
+          diagnosis.textContent = auditPiece.auditAfter.diagnosis;
+        }
+        displayBox.style.opacity = '1';
+      }, 120);
+    }
+
+    // ==========================================
+    // 6. FULL-PIECE READING MODAL
+    // ==========================================
+    const modal = document.getElementById('readingModal');
+    const modalCategory = document.getElementById('modalCategory');
+    const modalReadTime = document.getElementById('modalReadTime');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalSubtitle = document.getElementById('modalSubtitle');
+    const modalBody = document.getElementById('modalBody');
+    const modalScrollProgress = document.getElementById('modalScrollProgress');
+
+    function openReadingModal(pieceId) {
+      const article = PORTFOLIO_PROJECTS.find(p => p.id === pieceId);
+      if (!article) return;
+
+      modalCategory.textContent = article.deliverableTag || article.category;
+      modalReadTime.textContent = article.readTime || '3 min read';
+      modalTitle.textContent = article.title;
+      modalSubtitle.textContent = article.fullSubtitle;
+      modalBody.innerHTML = article.fullBody;
+      modalBody.scrollTop = 0;
+      if (modalScrollProgress) modalScrollProgress.style.width = '0%';
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeReadingModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    modalBody.addEventListener('scroll', () => {
+      const maxScroll = modalBody.scrollHeight - modalBody.clientHeight;
+      const pct = maxScroll > 0 ? (modalBody.scrollTop / maxScroll) * 100 : 0;
+      if (modalScrollProgress) modalScrollProgress.style.width = pct + '%';
+    }, { passive: true });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeReadingModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeReadingModal();
+      }
+    });
+
+    // ==========================================
+    // 7. EDITORIAL MOTION: SCROLL REVEALS & READING BAR
+    // ==========================================
+    const progressBar = document.getElementById('readingProgressBar');
+    const mainHeader = document.getElementById('mainHeader');
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      if (progressBar) {
+        progressBar.style.width = scrollPercent + '%';
+      }
+      if (mainHeader) {
+        if (scrollTop > 20) {
+          mainHeader.classList.add('shadow-sm');
+        } else {
+          mainHeader.classList.remove('shadow-sm');
+        }
+      }
+    }, { passive: true });
+
+    const revealElements = document.querySelectorAll('.reveal-on-scroll');
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -25px 0px'
+      });
+
+      revealElements.forEach(el => revealObserver.observe(el));
+    } else {
+      revealElements.forEach(el => el.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>
