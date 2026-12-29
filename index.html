@@ -1,0 +1,2108 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zainab Sansa | Marketing Strategist &amp; Brand Storyteller</title>
+
+  <!-- Editorial & Geometric Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-canvas: #FFFDFC;
+      --blush: #F7DED7;
+      --blush-soft: #FBF1EE;
+      --border-line: #EBC4C5;
+      --burgundy: #58092B;
+      --burgundy-muted: rgba(88, 9, 43, 0.56);
+      --burgundy-body: rgba(88, 9, 43, 0.84);
+      --dusty-rose: #B16D80;
+      --dusty-rose-dark: #975467;
+      --shadow-card: 0 12px 32px -12px rgba(88, 9, 43, 0.08);
+      --shadow-dock: 0 16px 40px -8px rgba(88, 9, 43, 0.35);
+      --caption-bg: rgba(88, 9, 43, 0.92);
+      --caption-text: #FFFDFC;
+      --dock-bg: #58092B;
+      --dock-active-bg: #F7DED7;
+      --dock-active-text: #58092B;
+      --hub-bg: #58092B;
+      --hub-text: #FFFDFC;
+      --hub-ring: #F7DED7;
+      --card-gradient: linear-gradient(155deg, #FBF1EE 0%, #F7DED7 100%);
+    }
+
+    html.dark {
+      --bg-canvas: #14060C;
+      --blush: #29101B;
+      --blush-soft: #1E0B14;
+      --border-line: #421C2D;
+      --burgundy: #F7DED7;
+      --burgundy-muted: rgba(247, 222, 215, 0.58);
+      --burgundy-body: rgba(247, 222, 215, 0.84);
+      --dusty-rose: #C87E92;
+      --dusty-rose-dark: #B16D80;
+      --shadow-card: 0 14px 34px -10px rgba(0, 0, 0, 0.55);
+      --shadow-dock: 0 16px 40px -8px rgba(0, 0, 0, 0.75);
+      --caption-bg: rgba(20, 6, 12, 0.9);
+      --caption-text: #F7DED7;
+      --dock-bg: #29101B;
+      --dock-active-bg: #F7DED7;
+      --dock-active-text: #14060C;
+      --hub-bg: #2D111E;
+      --hub-text: #F7DED7;
+      --hub-ring: #421C2D;
+      --card-gradient: linear-gradient(155deg, #1E0B14 0%, #2B111D 100%);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg-canvas);
+      color: var(--burgundy);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      padding-bottom: 6rem;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    body::selection {
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 68rem;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 1.25rem;
+      padding-right: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding-left: 2.25rem;
+        padding-right: 2.25rem;
+      }
+    }
+
+    /* Top Minimal Header Bar */
+    .top-bar {
+      padding-top: 1.35rem;
+      padding-bottom: 1.35rem;
+    }
+    .top-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border-line);
+    }
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-weight: 800;
+      font-size: 1.2rem;
+      letter-spacing: -0.03em;
+      color: var(--burgundy);
+    }
+    .brand-sparkle {
+      color: var(--dusty-rose);
+      font-size: 1.05rem;
+    }
+    .top-flow-tag {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--burgundy-muted);
+    }
+    .flow-text {
+      display: none;
+    }
+    @media (min-width: 640px) {
+      .flow-text {
+        display: inline;
+      }
+    }
+    .theme-toggle-btn {
+      width: 2.35rem;
+      height: 2.35rem;
+      border-radius: 9999px;
+      background-color: var(--blush);
+      border: 1px solid var(--border-line);
+      color: var(--burgundy);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s ease, background-color 0.25s ease, border-color 0.25s ease;
+    }
+    .theme-toggle-btn:hover {
+      border-color: var(--dusty-rose);
+      transform: scale(1.06);
+    }
+
+    /* Section Dividers (e.g., PROOF OF WORK ------ 01 / REAL RESULTS) */
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border-line);
+      margin-bottom: 2rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--burgundy-muted);
+    }
+
+    /* Two-Tone Big Editorial Headlines */
+    .two-tone-heading {
+      font-size: 2.25rem;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: var(--burgundy);
+      margin-bottom: 1.75rem;
+    }
+    @media (min-width: 640px) {
+      .two-tone-heading {
+        font-size: 3.15rem;
+      }
+    }
+    .two-tone-heading .muted-line {
+      display: block;
+      color: var(--burgundy-muted);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      padding-top: 2rem;
+      padding-bottom: 4.5rem;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    @media (min-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 3.25rem;
+      }
+    }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--burgundy-muted);
+      margin-bottom: 1rem;
+    }
+    .hero-headline {
+      font-size: 2.5rem;
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.035em;
+      color: var(--burgundy);
+      margin-bottom: 1.35rem;
+    }
+    @media (min-width: 640px) {
+      .hero-headline {
+        font-size: 3.6rem;
+      }
+    }
+    .hero-headline .muted-part {
+      color: var(--burgundy-muted);
+    }
+    .hero-story {
+      font-size: 1rem;
+      color: var(--burgundy-body);
+      line-height: 1.72;
+      max-width: 35rem;
+      margin-bottom: 0.75rem;
+    }
+    .hero-fix {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--burgundy);
+      letter-spacing: 0.02em;
+      margin-bottom: 1.45rem;
+    }
+
+    /* Skill Pills Row */
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .skill-pill {
+      padding: 0.42rem 0.9rem;
+      border-radius: 9999px;
+      background-color: var(--blush-soft);
+      border: 1px solid var(--border-line);
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--burgundy);
+    }
+
+    /* Primary & Secondary Action Buttons */
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .btn-accent {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.85rem 1.55rem;
+      border-radius: 9999px;
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+      font-size: 0.86rem;
+      font-weight: 700;
+      box-shadow: 0 10px 24px -8px rgba(177, 109, 128, 0.55);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+    .btn-accent:hover {
+      background-color: var(--dusty-rose-dark);
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.82rem 1.4rem;
+      border-radius: 9999px;
+      background-color: var(--bg-canvas);
+      color: var(--burgundy);
+      border: 1px solid var(--border-line);
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+    }
+    .btn-outline:hover {
+      border-color: var(--dusty-rose);
+      background-color: var(--blush-soft);
+      transform: translateY(-2px);
+    }
+
+    /* Social Icon Chips Row */
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .social-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.52rem 0.95rem;
+      border-radius: 9999px;
+      background-color: var(--bg-canvas);
+      border: 1px solid var(--border-line);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--burgundy);
+      transition: all 0.2s ease;
+    }
+    .social-chip:hover {
+      border-color: var(--dusty-rose);
+      background-color: var(--blush-soft);
+      transform: translateY(-2px);
+    }
+
+    /* Right Column: Tall Rounded Portrait Card with Floating Caption Pill */
+    .portrait-card {
+      position: relative;
+      border-radius: 1.5rem;
+      background-color: var(--blush);
+      border: 1px solid var(--border-line);
+      overflow: hidden;
+      aspect-ratio: 4 / 4.6;
+      max-width: 25rem;
+      width: 100%;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: var(--shadow-card);
+    }
+    .portrait-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+    .portrait-fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--blush);
+      color: var(--burgundy);
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+    }
+    .portrait-fallback.show {
+      display: flex;
+    }
+    .portrait-caption-pill {
+      position: absolute;
+      left: 1rem;
+      right: 1rem;
+      bottom: 1rem;
+      padding: 0.85rem 1.15rem;
+      border-radius: 0.95rem;
+      background-color: var(--caption-bg);
+      backdrop-filter: blur(8px);
+      color: var(--caption-text);
+      border: 1px solid rgba(235, 196, 197, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.78rem;
+      transition: transform 0.2s ease;
+    }
+    .portrait-caption-pill:hover {
+      transform: translateY(-2px);
+    }
+    .portrait-caption-pill strong {
+      font-weight: 700;
+    }
+    .portrait-caption-pill span {
+      color: var(--blush);
+      font-size: 0.74rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    /* SECTION 01: PROOF OF WORK & CASE STUDIES */
+    .section-block {
+      padding-top: 3.5rem;
+      padding-bottom: 4.5rem;
+    }
+
+    /* 3-Column Metrics Strip */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-line);
+      margin-bottom: 3.25rem;
+    }
+    @media (min-width: 768px) {
+      .metrics-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.25rem;
+      }
+    }
+    .metric-item {
+      padding-top: 0.25rem;
+    }
+    .metric-number {
+      font-size: 2.25rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--burgundy);
+      line-height: 1.1;
+      margin-bottom: 0.45rem;
+    }
+    @media (min-width: 640px) {
+      .metric-number {
+        font-size: 2.65rem;
+      }
+    }
+    .metric-desc {
+      font-size: 0.84rem;
+      color: var(--burgundy-body);
+      line-height: 1.55;
+    }
+
+    /* Filter Tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+    .filter-tab {
+      padding: 0.5rem 1rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background-color: var(--blush-soft);
+      color: var(--burgundy);
+      border: 1px solid var(--border-line);
+      transition: all 0.2s ease;
+    }
+    .filter-tab:hover {
+      border-color: var(--dusty-rose);
+    }
+    .filter-tab.active {
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+      border-color: var(--dusty-rose);
+    }
+
+    /* 2-Column Numbered Editorial Project Cards */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem 1.75rem;
+    }
+    @media (min-width: 768px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .project-entry.span-full {
+        grid-column: span 2;
+      }
+    }
+    .project-entry {
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+    }
+    .project-entry.hidden-card {
+      display: none;
+    }
+    .project-visual-box {
+      position: relative;
+      border-radius: 1.25rem;
+      background: var(--card-gradient);
+      border: 1px solid var(--border-line);
+      padding: 1.5rem 1.5rem 3.5rem 1.5rem;
+      min-height: 15.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .project-entry:hover .project-visual-box {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card);
+      border-color: var(--dusty-rose);
+    }
+    .snap-block {
+      font-size: 0.85rem;
+      color: var(--burgundy-body);
+      line-height: 1.6;
+    }
+    .snap-tag {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--dusty-rose);
+      margin-bottom: 0.25rem;
+    }
+    .snap-divider {
+      margin-top: 0.85rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid rgba(235, 196, 197, 0.85);
+    }
+    .project-index-num {
+      position: absolute;
+      left: 1.35rem;
+      bottom: 1.15rem;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--burgundy-muted);
+      letter-spacing: 0.04em;
+    }
+    .project-arrow-btn {
+      position: absolute;
+      right: 1.15rem;
+      bottom: 0.95rem;
+      width: 2.35rem;
+      height: 2.35rem;
+      border-radius: 9999px;
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+    .project-entry:hover .project-arrow-btn {
+      background-color: var(--burgundy);
+      transform: scale(1.06);
+    }
+    .project-meta-below {
+      padding-top: 0.95rem;
+    }
+    .project-kicker {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--burgundy-muted);
+      margin-bottom: 0.3rem;
+    }
+    .project-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--burgundy);
+      line-height: 1.28;
+      letter-spacing: -0.015em;
+      margin-bottom: 0.35rem;
+    }
+    .project-subline {
+      font-size: 0.86rem;
+      color: var(--burgundy-body);
+      line-height: 1.55;
+    }
+
+    /* Interactive Before/After Box inside Featured Audit Card */
+    .audit-mini-panel {
+      background-color: var(--bg-canvas);
+      border: 1px solid var(--border-line);
+      border-radius: 0.9rem;
+      padding: 1rem 1.15rem;
+    }
+    .audit-mini-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+    }
+    .toggle-group {
+      display: inline-flex;
+      padding: 0.2rem;
+      border-radius: 9999px;
+      background-color: var(--blush-soft);
+      border: 1px solid var(--border-line);
+    }
+    .toggle-pill {
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--burgundy-muted);
+      transition: all 0.2s ease;
+    }
+    .toggle-pill.active-after {
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+    }
+    .toggle-pill.active-before {
+      background-color: var(--burgundy);
+      color: #ffffff;
+    }
+    .audit-quote-preview {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 1rem;
+      color: var(--burgundy);
+      line-height: 1.55;
+    }
+
+    /* SECTION 02: MY TOOLKIT (HUB & SPOKE DIAGRAM + 2x2 GRID) */
+    .toolkit-card {
+      border-radius: 1.5rem;
+      background-color: var(--blush-soft);
+      border: 1px solid var(--border-line);
+      padding: 2.25rem 1.5rem;
+    }
+    @media (min-width: 640px) {
+      .toolkit-card {
+        padding: 3rem 2.75rem;
+      }
+    }
+    .toolkit-eyebrow {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--burgundy-muted);
+      margin-bottom: 0.65rem;
+      display: block;
+    }
+
+    /* Hub and Spoke Visual Orbit */
+    .orbit-diagram {
+      position: relative;
+      max-width: 34rem;
+      margin: 2rem auto 2.5rem auto;
+      padding: 1.5rem 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+    .orbit-ring-bg {
+      display: none;
+    }
+    .orbit-center-hub {
+      width: 9.25rem;
+      height: 9.25rem;
+      border-radius: 9999px;
+      background-color: var(--hub-bg);
+      color: var(--hub-text);
+      border: 6px solid var(--hub-ring);
+      box-shadow: 0 12px 30px rgba(88, 9, 43, 0.22);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      z-index: 2;
+      padding: 0.75rem;
+    }
+    .orbit-center-hub strong {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .orbit-center-hub span {
+      font-size: 0.68rem;
+      color: var(--blush);
+      margin-top: 0.2rem;
+      line-height: 1.3;
+    }
+    .orbit-nodes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      z-index: 2;
+    }
+    .orbit-node {
+      padding: 0.55rem 1rem;
+      border-radius: 0.85rem;
+      background-color: var(--bg-canvas);
+      border: 1px solid var(--border-line);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      box-shadow: 0 4px 12px rgba(88, 9, 43, 0.05);
+    }
+
+    @media (min-width: 680px) {
+      .orbit-diagram {
+        height: 22rem;
+        justify-content: center;
+        padding: 0;
+      }
+      .orbit-ring-bg {
+        display: block;
+        position: absolute;
+        width: 17.5rem;
+        height: 17.5rem;
+        border-radius: 9999px;
+        border: 1px dashed var(--dusty-rose);
+        opacity: 0.55;
+      }
+      .orbit-nodes {
+        position: absolute;
+        inset: 0;
+        display: block;
+      }
+      .orbit-node {
+        position: absolute;
+        white-space: nowrap;
+      }
+      .node-top { top: 0.5rem; left: 50%; transform: translateX(-50%); }
+      .node-tl { top: 4.5rem; left: 1.5rem; }
+      .node-tr { top: 4.5rem; right: 1.5rem; }
+      .node-bl { bottom: 4.5rem; left: 1.5rem; }
+      .node-br { bottom: 4.5rem; right: 1.5rem; }
+      .node-bottom-l { bottom: 0.5rem; left: 24%; }
+      .node-bottom-r { bottom: 0.5rem; right: 24%; }
+    }
+
+    /* 2x2 Summary Box inside Toolkit */
+    .toolkit-matrix {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-radius: 1rem;
+      background-color: var(--bg-canvas);
+      border: 1px solid var(--border-line);
+      overflow: hidden;
+    }
+    @media (min-width: 640px) {
+      .toolkit-matrix {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .matrix-cell {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border-line);
+    }
+    .matrix-cell:last-child {
+      border-bottom: none;
+    }
+    @media (min-width: 640px) {
+      .matrix-cell:nth-child(odd) {
+        border-right: 1px solid var(--border-line);
+      }
+      .matrix-cell:nth-child(3),
+      .matrix-cell:nth-child(4) {
+        border-bottom: none;
+      }
+    }
+    .matrix-cell h4 {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--burgundy);
+      margin-bottom: 0.25rem;
+    }
+    .matrix-cell p {
+      font-size: 0.83rem;
+      color: var(--burgundy-body);
+    }
+
+    /* SECTION 03: VERTICAL TIMELINE EXPERIENCE */
+    .timeline-list {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2.25rem;
+      margin-top: 2rem;
+    }
+    .timeline-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+    }
+    @media (min-width: 720px) {
+      .timeline-row {
+        grid-template-columns: 11rem 1.5rem 1fr;
+        gap: 1.25rem;
+        align-items: start;
+      }
+    }
+    .timeline-date {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--burgundy-muted);
+      padding-top: 0.2rem;
+    }
+    .timeline-marker {
+      display: none;
+    }
+    @media (min-width: 720px) {
+      .timeline-marker {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: 100%;
+        padding-top: 0.35rem;
+      }
+      .timeline-dot {
+        width: 0.7rem;
+        height: 0.7rem;
+        border-radius: 9999px;
+        border: 2px solid var(--dusty-rose);
+        background-color: var(--bg-canvas);
+      }
+      .timeline-dot.current {
+        background-color: var(--dusty-rose);
+        box-shadow: 0 0 0 4px var(--blush);
+      }
+      .timeline-stem {
+        width: 1px;
+        flex: 1;
+        background-color: var(--border-line);
+        margin-top: 0.4rem;
+        min-height: 4.5rem;
+      }
+    }
+    .timeline-role-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .timeline-role {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--burgundy);
+    }
+    .current-badge {
+      padding: 0.18rem 0.6rem;
+      border-radius: 9999px;
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+      font-size: 0.62rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .timeline-org {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--burgundy-body);
+      margin-top: 0.15rem;
+      margin-bottom: 0.65rem;
+    }
+    .timeline-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .timeline-tag {
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+      background-color: var(--blush-soft);
+      border: 1px solid var(--border-line);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--burgundy-body);
+    }
+
+    /* SECTION 04: CERTIFICATIONS & EDUCATION CARDS */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+    }
+    @media (min-width: 640px) {
+      .cert-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .cert-card {
+      position: relative;
+      border-radius: 1.15rem;
+      background-color: var(--blush-soft);
+      border: 1px solid var(--border-line);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 9.5rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .cert-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--dusty-rose);
+    }
+    .cert-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--burgundy-muted);
+      margin-bottom: 0.65rem;
+    }
+    .cert-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--burgundy);
+      margin-bottom: 0.25rem;
+    }
+    .cert-sub {
+      font-size: 0.82rem;
+      color: var(--burgundy-body);
+    }
+    .cert-arrow {
+      align-self: flex-end;
+      color: var(--dusty-rose);
+      font-weight: 700;
+      margin-top: 0.75rem;
+    }
+
+    /* SECTION 05: CONTACT FOOTER */
+    .contact-section {
+      padding-top: 3.5rem;
+      padding-bottom: 3rem;
+    }
+    .contact-copy {
+      font-size: 1rem;
+      color: var(--burgundy-body);
+      max-width: 34rem;
+      line-height: 1.65;
+      margin-bottom: 1.75rem;
+    }
+    .contact-social-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--burgundy-muted);
+      margin-top: 2rem;
+      margin-bottom: 0.85rem;
+    }
+    .footer-copyright {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-line);
+      font-size: 0.76rem;
+      color: var(--burgundy-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    /* FLOATING PILL NAVIGATION DOCK (Bottom Center) */
+    .floating-dock-wrap {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 0;
+      right: 0;
+      z-index: 55;
+      display: flex;
+      justify-content: center;
+      padding: 0 0.75rem;
+      pointer-events: none;
+    }
+    .floating-dock {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.4rem;
+      border-radius: 9999px;
+      background-color: var(--dock-bg);
+      box-shadow: var(--shadow-dock);
+      border: 1px solid rgba(247, 222, 215, 0.18);
+    }
+    .dock-link {
+      padding: 0.5rem 0.9rem;
+      border-radius: 9999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: rgba(255, 253, 252, 0.84);
+      transition: all 0.2s ease;
+    }
+    .dock-link:hover {
+      color: #ffffff;
+    }
+    .dock-link.active-dock {
+      background-color: var(--dock-active-bg);
+      color: var(--dock-active-text);
+    }
+    .dock-divider {
+      width: 1px;
+      height: 1.25rem;
+      background-color: rgba(255, 253, 252, 0.2);
+      margin: 0 0.2rem;
+    }
+    .dock-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.5rem 1rem;
+      border-radius: 9999px;
+      background-color: var(--dusty-rose);
+      color: #ffffff;
+      font-size: 0.76rem;
+      font-weight: 700;
+      transition: background-color 0.2s ease;
+    }
+    .dock-cta:hover {
+      background-color: var(--dusty-rose-dark);
+    }
+
+    /* CASE STUDY READING MODAL */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      background-color: rgba(88, 9, 43, 0.65);
+      backdrop-filter: blur(4px);
+    }
+    .modal-overlay.open {
+      display: flex;
+    }
+    .modal-dialog {
+      width: 100%;
+      max-width: 48rem;
+      max-height: 86vh;
+      background-color: var(--bg-canvas);
+      border: 1px solid var(--border-line);
+      border-radius: 1.25rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.28);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .modal-header {
+      padding: 1.25rem 1.75rem;
+      border-bottom: 1px solid var(--border-line);
+      background-color: var(--blush-soft);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .modal-meta {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--dusty-rose);
+    }
+    .modal-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--burgundy);
+      margin-top: 0.3rem;
+      line-height: 1.25;
+    }
+    .modal-subtitle {
+      font-size: 0.82rem;
+      color: var(--burgundy-muted);
+      margin-top: 0.2rem;
+    }
+    .modal-close-btn {
+      padding: 0.5rem;
+      border-radius: 9999px;
+      background-color: var(--bg-canvas);
+      border: 1px solid var(--border-line);
+      color: var(--burgundy);
+    }
+    .modal-body {
+      padding: 1.75rem 2rem;
+      overflow-y: auto;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      color: var(--burgundy-body);
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+    .modal-body h4 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--burgundy);
+      margin-top: 0.35rem;
+    }
+    .modal-body ul {
+      padding-left: 1.3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .modal-callout {
+      padding: 1rem 1.15rem;
+      border-radius: 0.85rem;
+      background-color: var(--blush-soft);
+      border: 1px solid var(--border-line);
+    }
+    .modal-table-wrap {
+      overflow-x: auto;
+      border-radius: 0.85rem;
+      border: 1px solid var(--border-line);
+    }
+    .modal-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.84rem;
+    }
+    .modal-table th {
+      background-color: var(--blush);
+      padding: 0.75rem;
+      border-bottom: 1px solid var(--border-line);
+      font-weight: 700;
+    }
+    .modal-table td {
+      padding: 0.75rem;
+      border-bottom: 1px solid var(--border-line);
+    }
+    .modal-phases {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+    @media (min-width: 640px) {
+      .modal-phases {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .modal-phase-box {
+      padding: 0.9rem;
+      border-radius: 0.85rem;
+      background-color: var(--blush-soft);
+      border: 1px solid var(--border-line);
+      font-size: 0.84rem;
+    }
+    .modal-compare {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+    }
+    @media (min-width: 640px) {
+      .modal-compare {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .modal-footer {
+      padding: 1rem 1.75rem;
+      border-top: 1px solid var(--border-line);
+      background-color: var(--blush-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Minimal Header -->
+  <header class="top-bar" id="home">
+    <div class="container">
+      <div class="top-bar-inner">
+        <a href="#home" class="brand-mark">
+          <span>zainab</span>
+          <span class="brand-sparkle">&#10022;</span>
+        </a>
+
+        <div class="top-flow-tag">
+          <span class="flow-text">Research &rarr; Positioning &rarr; Growth</span>
+          <button type="button" id="themeToggleBtn" onclick="toggleDarkMode()" class="theme-toggle-btn" aria-label="Toggle dark mode" title="Switch Light / Dark Mode">
+            <svg id="iconMoon" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg id="iconSun" width="17" height="17" style="display:none;" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Left Column: Bold Two-Tone Headline + Your Story + Pills + CTAs -->
+        <div>
+          <div class="hero-kicker">
+            <span>HI THERE, I'M ZAINAB</span>
+            <span>&#128075;</span>
+          </div>
+
+          <h1 class="hero-headline">
+            Marketing Strategist <span class="muted-part">| Brand Storyteller.</span>
+          </h1>
+
+          <p class="hero-story">
+            Most brand content sounds like it was written by a committee trying not to offend anyone. It gets posted, maybe gets a few polite likes from the team, and quietly disappears into the feed. Meanwhile, the real ideas get buried under generic captions and forgettable buzzwords.
+          </p>
+
+          <p class="hero-fix">I FIX THAT.</p>
+
+          <!-- Core Domain Pills -->
+          <div class="pill-row">
+            <span class="skill-pill">Content Strategy</span>
+            <span class="skill-pill">Brand Positioning</span>
+            <span class="skill-pill">Conversion Audits</span>
+            <span class="skill-pill">SaaS, Wellness &amp; Lifestyle</span>
+          </div>
+
+          <!-- Primary & Secondary Action Buttons -->
+          <div class="cta-row">
+            <a href="#contact" class="btn-accent">
+              <span>Work With Me</span>
+              <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+            </a>
+
+            <a href="#work" class="btn-outline">
+              <span>View My Strategies &amp; Work</span>
+            </a>
+          </div>
+
+          <!-- Social Icon Chips -->
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/zainab-sansa/" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="https://x.com/temisparkles_" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span>X</span>
+            </a>
+
+            <a href="https://www.instagram.com/temisparkles_/" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <span>Instagram</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Tall Rounded Portrait Card with Floating Caption Pill -->
+        <div>
+          <div class="portrait-card">
+            <img
+              src="headshot.jpg"
+              alt="Zainab Sansa: Marketing Strategist and Brand Storyteller"
+              onerror="this.style.display='none'; document.getElementById('headshotFallback').classList.add('show');"
+            />
+            <div id="headshotFallback" class="portrait-fallback">ZS</div>
+
+            <a href="#work" class="portrait-caption-pill">
+              <strong>Zainab, in her element</strong>
+              <span>
+                Strategy &amp; stories
+                <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 / REAL RESULTS & SELECTED WORK -->
+  <section id="work" class="section-block">
+    <div class="container">
+      <div class="section-divider">
+        <span>PROOF OF WORK</span>
+        <span>01 / REAL RESULTS</span>
+      </div>
+
+      <h2 class="two-tone-heading">
+        Nice ideas are cool.
+        <span class="muted-line">Actual impact? Even cooler.</span>
+      </h2>
+
+      <!-- 3-Column Metrics Strip -->
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <div class="metric-number">2,000+</div>
+          <p class="metric-desc">Tech builders, developers, and founders engaged through DevFest multi-channel storytelling.</p>
+        </div>
+
+        <div class="metric-item">
+          <div class="metric-number">6+ Brands</div>
+          <p class="metric-desc">Across SaaS, public health, skincare, consumer lifestyle, and startup ecosystems.</p>
+        </div>
+
+        <div class="metric-item">
+          <div class="metric-number">3-Stage</div>
+          <p class="metric-desc">Funnel accountability tying every campaign to Attention, Buyer Trust, and Revenue Action.</p>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div id="filterTabs" class="filter-bar" role="tablist" aria-label="Filter portfolio work by category">
+        <button type="button" data-filter="All Work" class="filter-tab active">All Work</button>
+        <button type="button" data-filter="Strategy Notes" class="filter-tab">Strategy Notes &amp; Calendars</button>
+        <button type="button" data-filter="Website Audits" class="filter-tab">Website Audits</button>
+        <button type="button" data-filter="B2B Storytelling" class="filter-tab">B2B Storytelling</button>
+        <button type="button" data-filter="Brand Breakdowns" class="filter-tab">Brand Breakdowns</button>
+      </div>
+
+      <!-- 2-Column Numbered Case Studies Grid -->
+      <div id="writingGrid" class="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- 02 / MY TOOLKIT -->
+  <section id="skills" class="section-block">
+    <div class="container">
+      <div class="section-divider">
+        <span>HOW I WORK</span>
+        <span>02 / MY TOOLKIT</span>
+      </div>
+
+      <div class="toolkit-card">
+        <span class="toolkit-eyebrow">A LITTLE BIT OF EVERYTHING. A LOT OF STRATEGY FIRST.</span>
+        <h2 class="two-tone-heading" style="margin-bottom: 0.5rem;">
+          One marketing strategist,
+          <span class="muted-line">many useful superpowers.</span>
+        </h2>
+
+        <!-- Interactive Hub-and-Spoke Orbit Diagram -->
+        <div class="orbit-diagram">
+          <div class="orbit-ring-bg"></div>
+
+          <div class="orbit-center-hub">
+            <strong>Zainab</strong>
+            <span>Strategy &times; Story</span>
+          </div>
+
+          <div class="orbit-nodes">
+            <span class="orbit-node node-top">Content calendars</span>
+            <span class="orbit-node node-tl">Brand positioning</span>
+            <span class="orbit-node node-tr">Audience research</span>
+            <span class="orbit-node node-bl">B2B &amp; B2C copy</span>
+            <span class="orbit-node node-br">Website audits</span>
+            <span class="orbit-node node-bottom-l">SEO &amp; GEO</span>
+            <span class="orbit-node node-bottom-r">Campaign direction</span>
+          </div>
+        </div>
+
+        <!-- 2x2 Summary Matrix -->
+        <div class="toolkit-matrix">
+          <div class="matrix-cell">
+            <h4>Brand &amp; Positioning</h4>
+            <p>Uncover buyer hesitation and sharpen how your product stands out.</p>
+          </div>
+          <div class="matrix-cell">
+            <h4>Editorial &amp; Content Calendars</h4>
+            <p>Build 30-to-90-day content engines and clear creative briefs.</p>
+          </div>
+          <div class="matrix-cell">
+            <h4>Conversion &amp; B2B Storytelling</h4>
+            <p>Turn complex features into human stories people remember and buy from.</p>
+          </div>
+          <div class="matrix-cell">
+            <h4>Commercial Measurement</h4>
+            <p>Track watch time, saves, shares, and qualified pipeline, not vanity likes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 / EXPERIENCE TIMELINE -->
+  <section id="journey" class="section-block">
+    <div class="container">
+      <div class="section-divider">
+        <span>THE JOURNEY SO FAR</span>
+        <span>03 / EXPERIENCE</span>
+      </div>
+
+      <h2 class="two-tone-heading">
+        Quite a few hats.
+        <span class="muted-line">One mission: brands growing.</span>
+      </h2>
+
+      <div class="timeline-list">
+        <div class="timeline-row">
+          <div class="timeline-date">2025 &ndash; 2026</div>
+          <div class="timeline-marker">
+            <span class="timeline-dot current"></span>
+            <span class="timeline-stem"></span>
+          </div>
+          <div>
+            <div class="timeline-role-top">
+              <h3 class="timeline-role">Marketing Team Member</h3>
+              <span class="current-badge">Ecosystem</span>
+            </div>
+            <p class="timeline-org">GDG Ilorin DevFest</p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Campaign messaging</span>
+              <span class="timeline-tag">Speaker spotlights</span>
+              <span class="timeline-tag">2,000+ tech builders</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-date">2024 &ndash; 2025</div>
+          <div class="timeline-marker">
+            <span class="timeline-dot"></span>
+            <span class="timeline-stem"></span>
+          </div>
+          <div>
+            <div class="timeline-role-top">
+              <h3 class="timeline-role">Content &amp; Social Media Manager</h3>
+            </div>
+            <p class="timeline-org">Cytobiz Medicals (Public &amp; Environmental Health)</p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Health storytelling</span>
+              <span class="timeline-tag">Multi-brand voice</span>
+              <span class="timeline-tag">Educational series</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-date">2024 &ndash; 2025</div>
+          <div class="timeline-marker">
+            <span class="timeline-dot"></span>
+            <span class="timeline-stem"></span>
+          </div>
+          <div>
+            <div class="timeline-role-top">
+              <h3 class="timeline-role">Content Team Lead</h3>
+            </div>
+            <p class="timeline-org">Hult Prize, University of Ilorin Chapter</p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Campaign direction</span>
+              <span class="timeline-tag">Creative briefs</span>
+              <span class="timeline-tag">Team leadership</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-date">2024</div>
+          <div class="timeline-marker">
+            <span class="timeline-dot"></span>
+          </div>
+          <div>
+            <div class="timeline-role-top">
+              <h3 class="timeline-role">Content &amp; Social Media Strategist</h3>
+            </div>
+            <p class="timeline-org">Akédé &amp; Lorenzo TV</p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Startup storytelling</span>
+              <span class="timeline-tag">Content calendars</span>
+              <span class="timeline-tag">Multi-channel growth</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 / EDUCATION & CREDENTIALS -->
+  <section id="credentials" class="section-block">
+    <div class="container">
+      <div class="section-divider">
+        <span>EDUCATION &amp; CERTIFICATIONS</span>
+        <span>04 / CONTINUOUS LEARNING</span>
+      </div>
+
+      <h2 class="two-tone-heading">
+        Always learning.
+        <span class="muted-line">Always applying.</span>
+      </h2>
+
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div>
+            <div class="cert-top">
+              <span>University of Ilorin</span>
+              <span>2022 &ndash; 2026</span>
+            </div>
+            <h3 class="cert-title">B.Sc. Chemistry (Second Class Upper)</h3>
+            <p class="cert-sub">Analytical research rigor applied to market insights and evidence-led storytelling</p>
+          </div>
+          <span class="cert-arrow">&#8599;</span>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <div class="cert-top">
+              <span>HubSpot Academy</span>
+              <span>In Progress</span>
+            </div>
+            <h3 class="cert-title">Content Marketing Certification</h3>
+            <p class="cert-sub">Content frameworks, SEO discovery, and lifecycle storytelling</p>
+          </div>
+          <span class="cert-arrow">&#8599;</span>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <div class="cert-top">
+              <span>Google Developer Groups on Campus</span>
+              <span>2025</span>
+            </div>
+            <h3 class="cert-title">Core Team Member, Media &amp; Content</h3>
+            <p class="cert-sub">Technical event storytelling for CareerFest and Build with AI</p>
+          </div>
+          <span class="cert-arrow">&#8599;</span>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <div class="cert-top">
+              <span>Hult Prize &amp; DevFest Ilorin</span>
+              <span>2024 &ndash; 2026</span>
+            </div>
+            <h3 class="cert-title">Content &amp; Marketing Leadership</h3>
+            <p class="cert-sub">Cross-functional campaign direction across youth and tech ecosystems</p>
+          </div>
+          <span class="cert-arrow">&#8599;</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 / CONTACT FOOTER -->
+  <footer id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-divider">
+        <span>LET'S MAKE SOMETHING HAPPEN</span>
+        <span>05 / CONTACT</span>
+      </div>
+
+      <h2 class="two-tone-heading">
+        Have a brand to sharpen?
+        <span class="muted-line">Let's make it happen.</span>
+      </h2>
+
+      <p class="contact-copy">
+        A product to position, a content engine to build, or a story that deserves better than generic captions? My inbox is open.
+      </p>
+
+      <div class="cta-row">
+        <button id="copyEmailFooterBtn" type="button" onclick="copyEmailAddress('copyEmailFooterBtn', 'copyEmailFooterText')" class="btn-accent">
+          <span id="copyEmailFooterText">Say hello (Copy Email)</span>
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+        </button>
+      </div>
+
+      <p class="contact-social-label">Or catch me somewhere on the internet:</p>
+
+      <div class="social-row">
+        <a href="https://www.linkedin.com/in/zainab-sansa/" target="_blank" rel="noopener noreferrer" class="social-chip">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <a href="https://x.com/temisparkles_" target="_blank" rel="noopener noreferrer" class="social-chip">
+          <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          <span>X (@temisparkles_)</span>
+        </a>
+
+        <a href="https://www.instagram.com/temisparkles_/" target="_blank" rel="noopener noreferrer" class="social-chip">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span>Instagram (@temisparkles_)</span>
+        </a>
+      </div>
+
+      <div class="footer-copyright">
+        <span>&copy; 2026 Zainab Sansa. Marketing Strategist &amp; Brand Storyteller.</span>
+        <span>zainabsansa03@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom Pill Navigation Dock -->
+  <div class="floating-dock-wrap" aria-label="Quick section navigation">
+    <nav class="floating-dock">
+      <a href="#home" class="dock-link active-dock" data-dock="home">Home</a>
+      <a href="#work" class="dock-link" data-dock="work">Work</a>
+      <a href="#skills" class="dock-link" data-dock="skills">Skills</a>
+      <a href="#journey" class="dock-link" data-dock="journey">Journey</a>
+      <span class="dock-divider"></span>
+      <a href="#contact" class="dock-cta">
+        <span>Contact</span>
+        <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Full-Piece Scrollable Case Study & Strategy Modal -->
+  <div id="readingModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div class="modal-meta">
+            <span id="modalCategory">Category</span> &bull; <span id="modalReadTime">3 min read</span>
+          </div>
+          <h3 id="modalTitle" class="modal-title">Piece Title</h3>
+          <p id="modalSubtitle" class="modal-subtitle">Subtitle / Context</p>
+        </div>
+        <button type="button" onclick="closeReadingModal()" aria-label="Close reading view" class="modal-close-btn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div id="modalBody" class="modal-body"></div>
+
+      <div class="modal-footer">
+        <span style="font-size: 0.78rem; font-weight: 600; color: var(--burgundy-muted);">Strategy &amp; Execution by Zainab Sansa</span>
+        <div style="display: flex; align-items: center; gap: 0.65rem;">
+          <button type="button" onclick="closeReadingModal()" class="btn-outline" style="padding: 0.5rem 1rem; font-size: 0.78rem;">
+            Back to Portfolio
+          </button>
+          <a href="#contact" onclick="closeReadingModal()" class="btn-accent" style="padding: 0.5rem 1rem; font-size: 0.78rem;">
+            Work With Me
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Portfolio Engine -->
+  <script>
+    const PORTFOLIO_PROJECTS = [
+      {
+        id: 'paint-brand-strategy',
+        indexNum: '01',
+        category: 'Strategy Notes',
+        kicker: 'STRATEGY NOTE & CONTENT CALENDAR • 2026',
+        readTime: '4 min read',
+        featuredFullWidth: false,
+        title: 'Turning a Commodity Paint Manufacturer into a High-Trust Brand',
+        subline: '3-pillar content engine combining live durability torture tests, artisan UGC spotlights, and shade-accuracy cheat sheets.',
+        problemSnap: 'High-quality paint treated as "just another brand" with low engagement among contractors, artisans, and homeowners.',
+        solutionSnap: '3-pillar content engine combining live durability torture tests, artisan UGC spotlights, and shade-accuracy cheat sheets.',
+        hasAuditToggle: false,
+        fullSubtitle: 'Strategy Case Study • Audience Segmentation, Content Pillars & Weekly Rollout Calendar',
+        fullBody: `
+          <div class="modal-callout">
+            <span class="snap-tag">1. The Problem &amp; Market Diagnosis</span>
+            <p>A Nigerian paint manufacturer produced superior, weather-shielding paint, yet their social media read like a static product catalog. Engagement was flat because Nigerian homeowners and contractors are deeply skeptical of generic "high quality" claims after being burned by watered-down products that peel or chalk during rainy season.</p>
+          </div>
+
+          <h4>2. Research &amp; Audience Insight</h4>
+          <p>Instead of speaking only to end buyers, I segmented the decision-making chain into three distinct groups: <strong>homeowners</strong> (who fear costly repainting), <strong>contractors</strong> (who want reliable coverage), and <strong>painters/artisans</strong> (the overlooked gatekeepers standing in paint shops recommending which bucket to buy).</p>
+
+          <h4>3. The 3-Pillar Content Strategy</h4>
+          <ul>
+            <li><strong>Pillar 1: “The Damp Wall &amp; Rainy Season Torture Test” (Proof Over Claims):</strong> Unscripted 30-45s Reels filmed on real POP/cement sites scrubbing red palm oil and soot off matte walls and blasting painted blocks with high-pressure water.</li>
+            <li><strong>Pillar 2: “No Filter, Just Finish” (Artisan UGC &amp; Gatekeeper Loyalty):</strong> Bi-weekly painter spotlight challenge rewarding raw, daylight before-and-after wall transformations with free buckets, work gear, and tag visibility to win new clients.</li>
+            <li><strong>Pillar 3: “What My Painter Mixed vs. What I Ordered” (Save-Worthy Color Authority):</strong> Relatable renovation skits paired with 4-slide undertone cheat sheets (how Lagos afternoon sun vs. indoor warm bulbs shifts paint shades).</li>
+          </ul>
+
+          <h4>4. Sample Weekly Editorial Rhythm</h4>
+          <div class="modal-table-wrap">
+            <table class="modal-table">
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>Content Pillar</th>
+                  <th>Format &amp; Goal</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Monday</strong></td>
+                  <td>Color &amp; Undertone Authority</td>
+                  <td>4-Slide Saveable Cheat Sheet Carousel (Homeowners)</td>
+                </tr>
+                <tr>
+                  <td><strong>Wednesday</strong></td>
+                  <td>Rainy Season Torture Test</td>
+                  <td>35s Split-Screen Reel/TikTok (Proof &amp; WhatsApp Shares)</td>
+                </tr>
+                <tr>
+                  <td><strong>Friday</strong></td>
+                  <td>Artisan of the Week Spotlight</td>
+                  <td>UGC Transformation Reel + Phone Contact Tag (Artisan Loyalty)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `
+      },
+      {
+        id: 'wdrbe-proposal',
+        indexNum: '02',
+        category: 'Strategy Notes',
+        kicker: '90-DAY EDITORIAL & SEO/GEO PLAN • 2026',
+        readTime: '4 min read',
+        featuredFullWidth: false,
+        title: 'Wdrbe: 30-60-90 Day Editorial Growth & Search Discovery Strategy',
+        subline: 'Full-funnel "Wardrobe Intelligence" editorial system spanning SEO/GEO guides, short-form demos, and lifecycle email.',
+        problemSnap: 'How to drive organic discovery and app adoption for a digital wardrobe & resale platform before users ever download the app.',
+        solutionSnap: 'Full-funnel "Wardrobe Intelligence" editorial system spanning SEO/GEO guides, short-form demos, and lifecycle email.',
+        hasAuditToggle: false,
+        fullSubtitle: 'Wdrbe • Content Marketing Strategy, Search Discovery (SEO/GEO) & Phased Rollout',
+        fullBody: `
+          <div class="modal-callout">
+            <span class="snap-tag">1. Strategic Thesis: Utility Before Download</span>
+            <p>Wdrbe sits at the intersection of wardrobe organization, AI-assisted styling, and resale. Instead of leading with loud feature announcements, the central editorial idea is practical: <strong>help people get more wear, clarity, and value from clothes they already own.</strong></p>
+          </div>
+
+          <h4>2. Multi-Channel Editorial Architecture</h4>
+          <ul>
+            <li><strong>Website &amp; Search (SEO + GEO):</strong> Structured, direct answers to high-intent wardrobe organization, capsule styling, and cost-per-wear questions built to rank in search and AI answer engines.</li>
+            <li><strong>Short-Form Social (Instagram &amp; TikTok):</strong> Outcome-first visual comparisons showing outfit-planning friction before and after digital cataloging.</li>
+            <li><strong>Email &amp; Lifecycle Retention:</strong> Weekly wardrobe prompts that guide subscribers from passive readers to active cataloging and resale listings.</li>
+          </ul>
+
+          <h4>3. Phased 30-60-90 Day Implementation Plan</h4>
+          <div class="modal-phases">
+            <div class="modal-phase-box">
+              <span class="snap-tag">Days 1&ndash;30: Foundation</span>
+              <p>Audit existing content, lock 4 core editorial pillars, establish voice checks, and ship first search cluster.</p>
+            </div>
+            <div class="modal-phase-box">
+              <span class="snap-tag">Days 31&ndash;60: Distribution</span>
+              <p>Launch recurring short-form video series, repurpose guides into social carousels, and A/B test feature vs. outcome hooks.</p>
+            </div>
+            <div class="modal-phase-box">
+              <span class="snap-tag">Days 61&ndash;90: Optimization</span>
+              <p>Review baseline conversion signals (product visits, signups, activation) and double down on top-converting entry points.</p>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 'uncover-audit',
+        indexNum: '03',
+        category: 'Website Audits',
+        kicker: 'WEBSITE CONVERSION AUDIT • 2026',
+        readTime: '3 min read',
+        featuredFullWidth: true,
+        title: 'Uncover Skincare: Landing Page Messaging Audit & Outcome-Led Rewrite',
+        subline: 'Rewrote hero product copy around Lagos humidity, zero white cast, and dark spot protection to remove purchase hesitation.',
+        hasAuditToggle: true,
+        auditBefore: {
+          quote: '“Formulated with lightweight humectants and broad-spectrum UV filters to support skin barrier health without residue.”'
+        },
+        auditAfter: {
+          quote: '“Lightweight daily sun protection built for Lagos heat and humidity. Zero white cast, zero midday grease, and real protection against dark spots so your skin stays calm from morning traffic to evening.”'
+        },
+        fullSubtitle: 'Conversion Audit Case Study: Uncover Skincare • Turning Technical Features into Buyer Conviction',
+        fullBody: `
+          <div class="modal-callout">
+            <span class="snap-tag">1. The Business Objective</span>
+            <p>Increase product page conversion rates by helping everyday skincare shoppers immediately see how Uncover’s daily sunscreen solves their real-world skin concerns without needing a dermatology dictionary.</p>
+          </div>
+          <h4>2. Where Shoppers Were Dropping Off</h4>
+          <ul>
+            <li><strong>Missing Climate Context:</strong> Wearing sunscreen in temperate weather feels completely different from wearing it in Lagos heat and humidity.</li>
+            <li><strong>Unaddressed Melanin-Skin Objections:</strong> Two fears dominate sunscreen purchases: leaving a chalky white cast and feeling greasy by noon.</li>
+            <li><strong>Abstract Payoff:</strong> "Supports skin barrier health" sounds clinical; preventing stubborn dark spots is an urgent, tangible desire.</li>
+          </ul>
+          <h4>3. Side-by-Side Copy Transformation</h4>
+          <div class="modal-compare">
+            <div class="modal-phase-box">
+              <span class="snap-tag">Before (Feature-Led)</span>
+              <p style="font-style: italic; margin-top: 0.4rem;">“Formulated with lightweight humectants and broad-spectrum UV filters to support skin barrier health without residue.”</p>
+            </div>
+            <div class="modal-callout" style="border-color: var(--dusty-rose);">
+              <span class="snap-tag">After (Outcome-Led)</span>
+              <p style="font-weight: 600; margin-top: 0.4rem;">“Lightweight daily sun protection built for Lagos heat and humidity. Zero white cast, zero midday grease, and real protection against dark spots so your skin stays calm from morning traffic to evening.”</p>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 'seamless-b2b',
+        indexNum: '04',
+        category: 'B2B Storytelling',
+        kicker: 'B2B PRODUCT NARRATIVE & LINKEDIN • 2026',
+        readTime: '4 min read',
+        featuredFullWidth: false,
+        title: 'Seamless Technologies: Multi-Product Ecosystem Narrative & B2B Distribution',
+        subline: 'Human-centered storytelling connecting workflow bottlenecks and mid-month employee financial stress to clear business outcomes.',
+        problemSnap: 'Communicating an expansion from HR software into embedded finance (Breeze) and frontline operations (BWOP) without technical bloat.',
+        solutionSnap: 'Human-centered storytelling connecting manual workflow bottlenecks and mid-month employee financial stress to clear business outcomes.',
+        hasAuditToggle: false,
+        fullSubtitle: 'Seamless Technologies • Multi-Product Ecosystem Storytelling & LinkedIn Distribution',
+        fullBody: `
+          <div class="modal-callout">
+            <span class="snap-tag">Strategic Context</span>
+            <p>As Seamless evolved into Seamless Technologies, expanding into embedded finance with <strong>Breeze</strong> and frontline operations with <strong>BWOP</strong>, the storytelling opportunity was helping everyday employers and non-desk workers immediately see how these tools fit into daily life.</p>
+          </div>
+          <h4>LinkedIn Distribution Sample (Founders &amp; Operations Leads)</h4>
+          <div class="modal-phase-box" style="display:flex; flex-direction:column; gap:0.65rem;">
+            <p>Your team is not slow. They are just spending four hours every Friday copying numbers between three tabs that should have talked to each other on Monday.</p>
+            <p>Most growing businesses do not have a talent problem; they have a manual workflow bottleneck.</p>
+            <p>When routine invoicing, approvals, and status updates run automatically in the background, your best people actually get time to think, sell, and build.</p>
+            <p><strong>Fix the system, and the speed follows.</strong></p>
+          </div>
+          <h4>Product Narrative: Solving Mid-Month Financial Stress with Breeze</h4>
+          <p>Instead of abstract fintech terms like "liquidity infrastructure," framing Breeze around the 18th of the month, when an unexpected medical bill or school fee hits twelve days before payday, shows employers how earned-wage access boosts retention without straining company cash flow.</p>
+        `
+      },
+      {
+        id: 'dang-breakdown',
+        indexNum: '05',
+        category: 'Brand Breakdowns',
+        kicker: 'BRAND TEARDOWN • 2026',
+        readTime: '3 min read',
+        featuredFullWidth: false,
+        title: 'Brand Teardown: How DANG! Lifestyle Built Community Trust Before Selling SKUs',
+        subline: 'Deconstructed their community-first sequence, founder vulnerability, and unscripted social proof into repeatable growth lessons.',
+        problemSnap: 'Why most consumer brands struggle with cold product launches while DANG! Lifestyle turns drops into shared community milestones.',
+        solutionSnap: 'Deconstructed their community-first sequence, founder vulnerability, and unscripted social proof into repeatable growth lessons.',
+        hasAuditToggle: false,
+        fullSubtitle: 'Brand Positioning Teardown • Community-First Storytelling vs. Product-First Ads',
+        fullBody: `
+          <p>Most skincare and lifestyle brands start with a product formula and try to force a story around it after packaging arrives. <strong>DANG! Lifestyle</strong> inverted that sequence, and that decision explains why their launches convert without feeling like cold ads.</p>
+          <h4>1. Community Resonance Preceded the Product</h4>
+          <p>Born out of the <em>Diary of a Naija Girl (DANG)</em> storytelling community, the brand spent years building honest conversations and emotional trust with Nigerian women before launching a single candle or skincare bottle.</p>
+          <h4>2. Real Skin Journeys Over Sterile Studio Polish</h4>
+          <p>Rather than hiding behind clinical ingredient jargon, they anchor messaging in real skin journeys, founder candor, community product testing, and intentional self-care for melanin-rich skin.</p>
+          <h4>3. Strategic Takeaway for Brands</h4>
+          <p>When an audience already recognizes their own voice inside your brand’s content, every product release feels like a shared milestone rather than an interruption.</p>
+        `
+      },
+      {
+        id: 'disappearing-act',
+        indexNum: '06',
+        category: 'Brand Breakdowns',
+        kicker: 'CAMPAIGN CONCEPT & VIDEO SERIES • 2026',
+        readTime: '3 min read',
+        featuredFullWidth: false,
+        title: '“The Disappearing Act”: Pattern-Interrupt Consumer Campaign & Reels Series',
+        subline: 'Built a low-budget campaign and short-form Reels series ("Where Did It Go This Time?") around losing lip balm before finishing it.',
+        problemSnap: 'Everyday lip care brands blend into repetitive studio swatches and generic "24-hour hydration" claims audiences scroll past.',
+        solutionSnap: 'Built a low-budget campaign and short-form Reels series ("Where Did It Go This Time?") around losing lip balm before finishing it.',
+        hasAuditToggle: false,
+        fullSubtitle: 'Creative Campaign Direction • Short-Form Video Hooks & Packaging Copy',
+        fullBody: `
+          <div class="modal-callout">
+            <span class="snap-tag">The Consumer Truth</span>
+            <p>People rarely lose a lip balm because they dislike it; they lose it because it disappears into handbags, trouser pockets, and car seats right before they finish it.</p>
+          </div>
+          <h4>Recurring Short-Form Series: “Where Did It Go This Time?”</h4>
+          <div class="modal-phase-box">
+            <span class="snap-tag">Episode 1 Hook (0:00 &ndash; 0:04)</span>
+            <p style="font-style: italic; margin-top: 0.35rem;">“You have never actually finished a lip balm in your life. It just enters another dimension around week three. Meet the one you will actually guard with your life.”</p>
+          </div>
+          <h4>Packaging &amp; Social Micro-Copy</h4>
+          <p><strong>“Fits in your smallest bag. Survives Harmattan lips. Just try not to lend it to your friend ‘for two seconds.’”</strong></p>
+        `
+      }
+    ];
+
+    let currentAuditMode = 'after';
+
+    function renderPortfolioCards() {
+      const grid = document.getElementById('writingGrid');
+      if (!grid) return;
+
+      grid.innerHTML = PORTFOLIO_PROJECTS.map((item) => {
+        const spanClass = item.featuredFullWidth ? 'span-full' : '';
+
+        const innerVisual = item.hasAuditToggle ? `
+          <div class="audit-mini-panel" onclick="event.stopPropagation()">
+            <div class="audit-mini-top">
+              <span class="snap-tag" style="margin-bottom:0;">Interactive Before / After</span>
+              <div class="toggle-group">
+                <button type="button" id="btnBefore" onclick="toggleAuditCopy('before')" class="toggle-pill">Before</button>
+                <button type="button" id="btnAfter" onclick="toggleAuditCopy('after')" class="toggle-pill active-after">After (Rewrite)</button>
+              </div>
+            </div>
+            <blockquote id="auditQuoteText" class="audit-quote-preview">${item.auditAfter.quote}</blockquote>
+          </div>
+        ` : `
+          <div class="snap-block">
+            <div>
+              <span class="snap-tag">The Problem</span>
+              <p>${item.problemSnap}</p>
+            </div>
+            <div class="snap-divider">
+              <span class="snap-tag" style="color: var(--burgundy);">Strategic Solution</span>
+              <p style="font-weight: 600; color: var(--burgundy);">${item.solutionSnap}</p>
+            </div>
+          </div>
+        `;
+
+        return `
+          <article data-category="${item.category}" class="project-entry ${spanClass}" onclick="openReadingModal('${item.id}')">
+            <div class="project-visual-box">
+              ${innerVisual}
+              <span class="project-index-num">${item.indexNum}</span>
+              <span class="project-arrow-btn" aria-label="Read full case study">
+                <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+              </span>
+            </div>
+
+            <div class="project-meta-below">
+              <div class="project-kicker">${item.kicker}</div>
+              <h3 class="project-title">${item.title}</h3>
+              <p class="project-subline">${item.subline}</p>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    renderPortfolioCards();
+
+    function toggleAuditCopy(mode) {
+      if (mode === currentAuditMode) return;
+      currentAuditMode = mode;
+
+      const auditPiece = PORTFOLIO_PROJECTS.find(p => p.id === 'uncover-audit');
+      if (!auditPiece) return;
+
+      const btnBefore = document.getElementById('btnBefore');
+      const btnAfter = document.getElementById('btnAfter');
+      const quote = document.getElementById('auditQuoteText');
+
+      if (mode === 'before') {
+        btnBefore.classList.add('active-before');
+        btnAfter.classList.remove('active-after');
+        quote.textContent = auditPiece.auditBefore.quote;
+      } else {
+        btnAfter.classList.add('active-after');
+        btnBefore.classList.remove('active-before');
+        quote.textContent = auditPiece.auditAfter.quote;
+      }
+    }
+
+    const filterButtons = document.querySelectorAll('.filter-tab');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const selectedCategory = btn.getAttribute('data-filter');
+        const cards = document.querySelectorAll('.project-entry');
+
+        filterButtons.forEach(tab => tab.classList.remove('active'));
+        btn.classList.add('active');
+
+        cards.forEach(card => {
+          const cardCat = card.getAttribute('data-category');
+          if (selectedCategory === 'All Work' || cardCat === selectedCategory) {
+            card.classList.remove('hidden-card');
+          } else {
+            card.classList.add('hidden-card');
+          }
+        });
+      });
+    });
+
+    function copyEmailAddress(btnId, textSpanId) {
+      const email = 'zainabsansa03@gmail.com';
+      const textEl = document.getElementById(textSpanId);
+      const originalText = textEl.textContent;
+
+      const tempInput = document.createElement('textarea');
+      tempInput.value = email;
+      tempInput.setAttribute('readonly', '');
+      tempInput.style.position = 'absolute';
+      tempInput.style.left = '-9999px';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      tempInput.setSelectionRange(0, 99999);
+
+      try {
+        document.execCommand('copy');
+      } catch (err) {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(email);
+        }
+      }
+      document.body.removeChild(tempInput);
+
+      textEl.textContent = 'Copied: zainabsansa03@gmail.com';
+      setTimeout(() => {
+        textEl.textContent = originalText;
+      }, 2400);
+    }
+
+    const modal = document.getElementById('readingModal');
+    const modalCategory = document.getElementById('modalCategory');
+    const modalReadTime = document.getElementById('modalReadTime');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalSubtitle = document.getElementById('modalSubtitle');
+    const modalBody = document.getElementById('modalBody');
+
+    function openReadingModal(pieceId) {
+      const article = PORTFOLIO_PROJECTS.find(p => p.id === pieceId);
+      if (!article) return;
+
+      modalCategory.textContent = article.category;
+      modalReadTime.textContent = article.readTime;
+      modalTitle.textContent = article.title;
+      modalSubtitle.textContent = article.fullSubtitle;
+      modalBody.innerHTML = article.fullBody;
+      modalBody.scrollTop = 0;
+
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeReadingModal() {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeReadingModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) {
+        closeReadingModal();
+      }
+    });
+
+    /* Active Dock Highlight on Scroll */
+    const dockLinks = document.querySelectorAll('.dock-link');
+    const sections = ['home', 'work', 'skills', 'journey'];
+
+    window.addEventListener('scroll', () => {
+      const scrollPos = window.scrollY + 260;
+      let currentId = 'home';
+
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= scrollPos) {
+          currentId = id;
+        }
+      });
+
+      dockLinks.forEach(link => {
+        if (link.getAttribute('data-dock') === currentId) {
+          link.classList.add('active-dock');
+        } else {
+          link.classList.remove('active-dock');
+        }
+      });
+    }, { passive: true });
+
+    /* Dark Mode Toggle with Persistence */
+    function applyTheme(isDark) {
+      const root = document.documentElement;
+      const moon = document.getElementById('iconMoon');
+      const sun = document.getElementById('iconSun');
+      if (isDark) {
+        root.classList.add('dark');
+        if (moon) moon.style.display = 'none';
+        if (sun) sun.style.display = 'block';
+      } else {
+        root.classList.remove('dark');
+        if (moon) moon.style.display = 'block';
+        if (sun) sun.style.display = 'none';
+      }
+    }
+
+    function toggleDarkMode() {
+      const nextDark = !document.documentElement.classList.contains('dark');
+      applyTheme(nextDark);
+      try {
+        localStorage.setItem('zainab-theme', nextDark ? 'dark' : 'light');
+      } catch (e) {}
+    }
+
+    (function initTheme() {
+      try {
+        const saved = localStorage.getItem('zainab-theme');
+        if (saved === 'dark') applyTheme(true);
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
